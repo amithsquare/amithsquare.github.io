@@ -13,9 +13,6 @@ const Home = () => {
   return (
     <div className="bg-background homepage w-full min-w-0">
       <Helmet>
-        <title>
-          A Square Studio | Architects, Interior & Farmhouse Design in India
-        </title>
         <meta
           name="description"
           content="A Square Studio provides architectural design, interior design, farmhouse architecture and turnkey project solutions across India, with a focus on New Delhi, Gwalior and Indore."
@@ -187,7 +184,7 @@ const Home = () => {
               spaces that are both beautiful and practical.
             </p>
             <p className="text-secondary/60 text-lg leading-relaxed mb-12">
-              Based in the heart of Madhya Pradesh,Gwalior Smartcity. We draw
+              Based in the heart of Madhya Pradesh, Gwalior Smartcity. We draw
               inspiration from the city's rich heritage while embracing global
               design trends to create unique solutions for our clients.
             </p>

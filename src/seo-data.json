@@ -1,0 +1,90 @@
+{
+  "/": {
+    "title": "A Square Studio | Architects, Interior & Farmhouse Design in India",
+    "description": "A Square Studio provides architectural design, interior design, farmhouse architecture and turnkey project solutions across India, with a focus on New Delhi, Gwalior and Indore."
+  },
+  "/about": {
+    "title": "About Us | A Square Studio",
+    "description": "Meet A Square Studio - an architectural and interior design firm serving New Delhi, Gwalior & Indore, dedicated to sustainable, functional, and beautiful spaces."
+  },
+  "/services": {
+    "title": "Our Services | Architectural & Interior Design | A Square Studio",
+    "description": "Architectural design, interior design, turnkey projects, 3D visualization, and renovation services from A Square Studio, serving clients across India."
+  },
+  "/projects": {
+    "title": "Our Projects | A Square Studio Portfolio",
+    "description": "Explore A Square Studio's portfolio of residential, commercial, and interior design projects across New Delhi, Gwalior & Indore."
+  },
+  "/projects/akash-apartment": {
+    "title": "Akash Appartment | Residential Project | A Square Studio",
+    "description": "A luxurious 5-bedroom villa that blends modern minimalism with traditional Indian elements. The design focuses on open spaces and natural light."
+  },
+  "/projects/it-company-noida": {
+    "title": "IT Company | Commercial Project | A Square Studio",
+    "description": "A state-of-the-art office space designed for a tech giant. The project emphasizes ergonomic design and collaborative work environments."
+  },
+  "/projects/minimalist-loft": {
+    "title": "Minimalist Loft | Interior Project | A Square Studio",
+    "description": "An interior design project for a young couple. The loft features a monochrome palette with gold accents to create a premium feel."
+  },
+  "/projects/anaisha-girls-hostel": {
+    "title": "Anaisha Girls Hostel | Renovation Project | A Square Studio",
+    "description": "Restoration of a colonial-era bungalow. We preserved the original architecture while integrating modern amenities and structural reinforcements."
+  },
+  "/blog": {
+    "title": "Blog | Architecture & Design Insights | A Square Studio",
+    "description": "Insights on modern architecture, interior design trends, and studio news from A Square Studio."
+  },
+  "/contact": {
+    "title": "Contact Us | A Square Studio",
+    "description": "Get in touch with A Square Studio for architectural and interior design consultations across India, with priority focus in New Delhi, Gwalior & Indore."
+  },
+  "/privacy-policy": {
+    "title": "Privacy Policy | A Square Studio",
+    "description": "Privacy Policy for A Square Studio - how we collect, use, and protect your information."
+  },
+  "/farmhouse-architecture": {
+    "title": "Farmhouse Architect & Turnkey Projects | A Square Studio",
+    "description": "Farmhouse architecture, interior design, and turnkey execution from A Square Studio - serving clients across India with priority experience in New Delhi, Gwalior & Indore."
+  },
+  "/corporate-office-design": {
+    "title": "Corporate Office Architecture & Interior Design | A Square Studio",
+    "description": "A Square Studio provides corporate office architecture, interior design, space planning, 3D visualization and turnkey execution for workplaces across India."
+  },
+  "/terms-of-service": {
+    "title": "Terms of Service | A Square Studio",
+    "description": "Terms of Service for using the A Square Studio website."
+  },
+  "/showroom-design": {
+    "title": "Showroom Architecture & Interior Design | A Square Studio",
+    "description": "A Square Studio provides showroom architecture, interior design, space planning, 3D visualization and turnkey execution for retail spaces across India."
+  },
+  "/restaurant-cafe-design": {
+    "title": "Restaurant & Cafe Architecture & Interior Design | A Square Studio",
+    "description": "A Square Studio provides restaurant and cafe architecture, interior design, space planning, 3D visualization and turnkey execution across India."
+  },
+  "/commercial-architecture": {
+    "title": "Commercial Architecture & Interior Design | A Square Studio",
+    "description": "A Square Studio provides commercial architecture, interior design, space planning, 3D visualization and turnkey execution for commercial spaces across India."
+  },
+  "/turnkey-projects": {
+    "title": "Turnkey Architecture, Interior Design & Execution | A Square Studio",
+    "description": "A Square Studio provides turnkey architecture, interior design, construction coordination and execution services for projects across India."
+  },
+  "/interior-design": {
+    "title": "Interior Design Services | A Square Studio",
+    "description": "A Square Studio provides interior design services for residential and commercial spaces, including space planning, materials, 3D visualization and execution."
+  },
+  "/architectural-design": {
+    "title": "Architectural Design Services | A Square Studio",
+    "description": "A Square Studio provides architectural design, planning, drawings, visualization and execution coordination for residential and commercial projects across India."
+  },
+  "/renovation": {
+    "title": "Renovation & Remodeling Services | A Square Studio",
+    "description": "A Square Studio provides renovation and remodeling services for residential and commercial spaces, including design, planning, interior upgrades and execution across India."
+  },
+  "/3d-visualization": {
+    "title": "3D Architectural Visualization & Rendering Services | A Square Studio",
+    "description": "A Square Studio provides 3D architectural visualization, interior and exterior rendering, and design visualization services for architecture and interior projects across India."
+  }
+}

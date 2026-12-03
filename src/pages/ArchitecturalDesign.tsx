@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import SectionHeading from "../components/SectionHeading";
 import WhatsAppCTA from "../components/WhatsAppCTA";
- import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
+import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
 
 const fadeIn = {
   initial: { opacity: 0, y: 30 },
@@ -442,7 +442,10 @@ const ArchitecturalDesign = () => {
             architectural project.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
-            <WhatsAppCTA message={WHATSAPP_MESSAGES.architecturalDesign} variant="dark" />
+            <WhatsAppCTA
+              message={WHATSAPP_MESSAGES.architecturalDesign}
+              variant="dark"
+            />
             <Link
               to="/contact"
               className="border border-primary/70 text-primary px-10 py-4 text-xs uppercase tracking-widest font-bold hover:bg-primary hover:text-secondary transition-all duration-500"

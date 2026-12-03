@@ -127,7 +127,6 @@ const FarmhouseArchitecture = () => {
   return (
     <div className="pt-16 md:pt-32 bg-background min-h-screen">
       <Helmet>
-        <title>Farmhouse Architect & Turnkey Projects | A Square Studio</title>
         <meta
           name="description"
           content="Farmhouse architecture, interior design, and turnkey execution from A Square Studio - serving clients across India with priority experience in New Delhi, Gwalior & Indore."
