@@ -91,6 +91,20 @@ const Contact = () => {
         },
         { publicKey: EMAILJS_PUBLIC_KEY },
       );
+
+      const gtag = (
+        window as Window & {
+          gtag?: (...args: unknown[]) => void;
+        }
+      ).gtag;
+
+      if (typeof gtag === "function") {
+        gtag("event", "generate_lead", {
+          event_category: "contact",
+          event_label: "Contact Page Quick Enquiry Form",
+        });
+      }
+
       setStatus("success");
       setFormData({
         name: "",
