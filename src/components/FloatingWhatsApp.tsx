@@ -1,19 +1,32 @@
-import React from 'react';
-import { FaWhatsapp } from 'react-icons/fa';
-import { motion } from 'motion/react';
+import { motion } from "motion/react";
+import { FaWhatsapp } from "react-icons/fa";
 import { buildWhatsAppUrl, WHATSAPP_MESSAGES } from "../lib/whatsapp";
 
 const FloatingWhatsApp = () => {
   return (
     <motion.a
       href={buildWhatsAppUrl(WHATSAPP_MESSAGES.general)}
+      onClick={() => {
+        const gtag = (
+          window as Window & {
+            gtag?: (...args: unknown[]) => void;
+          }
+        ).gtag;
+
+        if (typeof gtag === "function") {
+          gtag("event", "whatsapp_click", {
+            event_category: "contact",
+            event_label: "Floating WhatsApp Button",
+          });
+        }
+      }}
       target="_blank"
       rel="noopener noreferrer"
       initial={{ scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.9 }}
-      transition={{ type: 'spring', stiffness: 260, damping: 20, delay: 2 }}
+      transition={{ type: "spring", stiffness: 260, damping: 20, delay: 2 }}
       className="fixed bottom-8 right-8 z-50 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:bg-[#128C7E] transition-colors duration-300 group"
       aria-label="Chat on WhatsApp"
     >
