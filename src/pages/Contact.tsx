@@ -15,12 +15,16 @@ import { motion } from "motion/react";
 import React, { useState } from "react";
 import SectionHeading from "../components/SectionHeading";
 import { FAQS } from "../constants";
-import { buildWhatsAppUrl, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_MESSAGES } from "../lib/whatsapp";
+import {
+  buildWhatsAppUrl,
+  PHONE_DISPLAY,
+  PHONE_TEL,
+  WHATSAPP_MESSAGES,
+} from "../lib/whatsapp";
 
 const EMAILJS_SERVICE_ID = "service_2a5iwdm";
 const EMAILJS_TEMPLATE_ID = "template_dqjferh";
 const EMAILJS_PUBLIC_KEY = "8fd8pi01yZWaaz_s1";
-
 
 const PROJECT_TYPES = [
   "Architecture",
@@ -160,7 +164,21 @@ const Contact = () => {
                 WhatsApp Us
               </a>
               <a
-                 href={`tel:${PHONE_TEL}`}
+                href={`tel:${PHONE_TEL}`}
+                onClick={() => {
+                  const gtag = (
+                    window as Window & {
+                      gtag?: (...args: unknown[]) => void;
+                    }
+                  ).gtag;
+
+                  if (typeof gtag === "function") {
+                    gtag("event", "phone_click", {
+                      event_category: "contact",
+                      event_label: "Contact Page Call Button",
+                    });
+                  }
+                }}
                 className="border border-secondary/20 text-secondary px-6 py-3 text-xs uppercase tracking-widest font-bold text-center hover:bg-secondary/10 transition-colors"
               >
                 Call Us
@@ -241,10 +259,24 @@ const Contact = () => {
                       Call Us
                     </span>
                     <a
-                       href={`tel:${PHONE_TEL}`}
+                      href={`tel:${PHONE_TEL}`}
+                      onClick={() => {
+                        const gtag = (
+                          window as Window & {
+                            gtag?: (...args: unknown[]) => void;
+                          }
+                        ).gtag;
+
+                        if (typeof gtag === "function") {
+                          gtag("event", "phone_click", {
+                            event_category: "contact",
+                            event_label: "Contact Page Phone Number",
+                          });
+                        }
+                      }}
                       className="text-secondary text-lg font-serif hover:text-gold transition-colors"
                     >
-                     {PHONE_DISPLAY}
+                      {PHONE_DISPLAY}
                     </a>
                   </div>
                 </div>

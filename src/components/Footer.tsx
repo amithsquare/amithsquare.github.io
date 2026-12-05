@@ -157,6 +157,20 @@ const Footer = () => {
               <Phone className="text-gold shrink-0" size={20} />
               <a
                 href="tel:+919667641294"
+                onClick={() => {
+                  const gtag = (
+                    window as Window & {
+                      gtag?: (...args: unknown[]) => void;
+                    }
+                  ).gtag;
+
+                  if (typeof gtag === "function") {
+                    gtag("event", "phone_click", {
+                      event_category: "contact",
+                      event_label: "Footer Phone Number",
+                    });
+                  }
+                }}
                 className="text-secondary text-lg font-serif hover:text-gold transition-colors"
               >
                 +91-9667641294
