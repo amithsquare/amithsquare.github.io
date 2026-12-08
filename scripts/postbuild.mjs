@@ -97,7 +97,7 @@ for (const url of urls) {
   const outputFile =
     route === "/"
       ? path.join(dist, "index.html")
-      : path.join(dist, `${route.slice(1)}.html`);
+      : path.join(dist, route.slice(1), "index.html");
 
   fs.mkdirSync(path.dirname(outputFile), {
     recursive: true,
