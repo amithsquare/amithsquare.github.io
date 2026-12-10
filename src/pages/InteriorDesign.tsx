@@ -172,7 +172,7 @@ const InteriorDesign = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/interior-design"
+          href="https://asquarestudios.com/interior-design/"
         />
         <meta
           property="og:title"
@@ -185,7 +185,7 @@ const InteriorDesign = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/interior-design"
+          content="https://asquarestudios.com/interior-design/"
         />
         <meta
           property="og:image"
@@ -236,7 +236,7 @@ const InteriorDesign = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Interior Design",
-                item: "https://asquarestudios.com/interior-design",
+                item: "https://asquarestudios.com/interior-design/",
               },
             ],
           })}

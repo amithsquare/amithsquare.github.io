@@ -133,7 +133,7 @@ const FarmhouseArchitecture = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/farmhouse-architecture"
+          href="https://asquarestudios.com/farmhouse-architecture/"
         />
         <meta
           property="og:title"
@@ -146,7 +146,7 @@ const FarmhouseArchitecture = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/farmhouse-architecture"
+          content="https://asquarestudios.com/farmhouse-architecture/"
         />
         <meta
           property="og:image"
@@ -197,7 +197,7 @@ const FarmhouseArchitecture = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Farmhouse Architecture",
-                item: "https://asquarestudios.com/farmhouse-architecture",
+                item: "https://asquarestudios.com/farmhouse-architecture/",
               },
             ],
           })}

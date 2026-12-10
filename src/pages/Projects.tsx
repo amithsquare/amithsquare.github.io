@@ -26,7 +26,7 @@ const Projects = () => {
           name="description"
           content="Explore A Square Studio's portfolio of residential, commercial, and interior design projects across New Delhi, Gwalior & Indore."
         />
-        <link rel="canonical" href="https://asquarestudios.com/projects" />
+        <link rel="canonical" href="https://asquarestudios.com/projects/" />
       </Helmet>
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-10 md:mb-20 mt-18">

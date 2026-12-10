@@ -12,7 +12,7 @@ const PrivacyPolicy = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/privacy-policy"
+          href="https://asquarestudios.com/privacy-policy/"
         />
       </Helmet>
 

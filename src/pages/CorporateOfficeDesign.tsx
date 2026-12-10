@@ -173,7 +173,7 @@ const CorporateOfficeDesign = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/corporate-office-design"
+          href="https://asquarestudios.com/corporate-office-design/"
         />
         <meta
           property="og:title"
@@ -186,7 +186,7 @@ const CorporateOfficeDesign = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/corporate-office-design"
+          content="https://asquarestudios.com/corporate-office-design/"
         />
         <meta
           property="og:image"
@@ -237,7 +237,7 @@ const CorporateOfficeDesign = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Corporate Office Design",
-                item: "https://asquarestudios.com/corporate-office-design",
+                item: "https://asquarestudios.com/corporate-office-design/",
               },
             ],
           })}

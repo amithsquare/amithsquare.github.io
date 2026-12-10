@@ -12,7 +12,7 @@ const TermsOfService = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/terms-of-service"
+          href="https://asquarestudios.com/terms-of-service/"
         />
       </Helmet>
 

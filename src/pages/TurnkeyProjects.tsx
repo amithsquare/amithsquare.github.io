@@ -162,7 +162,7 @@ const TurnkeyProjects = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/turnkey-projects"
+          href="https://asquarestudios.com/turnkey-projects/"
         />
         <meta
           property="og:title"
@@ -175,7 +175,7 @@ const TurnkeyProjects = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/turnkey-projects"
+          content="https://asquarestudios.com/turnkey-projects/"
         />
         <meta
           property="og:image"
@@ -226,7 +226,7 @@ const TurnkeyProjects = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Turnkey Projects",
-                item: "https://asquarestudios.com/turnkey-projects",
+                item: "https://asquarestudios.com/turnkey-projects/",
               },
             ],
           })}

@@ -174,7 +174,7 @@ const CommercialArchitecture = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/commercial-architecture"
+          href="https://asquarestudios.com/commercial-architecture/"
         />
         <meta
           property="og:title"
@@ -187,7 +187,7 @@ const CommercialArchitecture = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/commercial-architecture"
+          content="https://asquarestudios.com/commercial-architecture/"
         />
         <meta
           property="og:image"
@@ -238,7 +238,7 @@ const CommercialArchitecture = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Commercial Architecture",
-                item: "https://asquarestudios.com/commercial-architecture",
+                item: "https://asquarestudios.com/commercial-architecture/",
               },
             ],
           })}

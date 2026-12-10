@@ -14,7 +14,7 @@ const Blog = () => {
           name="description"
           content="Insights on modern architecture, interior design trends, and studio news from A Square Studio."
         />
-        <link rel="canonical" href="https://asquarestudios.com/blog" />
+        <link rel="canonical" href="https://asquarestudios.com/blog/" />
       </Helmet>
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-20 mt-18">
@@ -58,7 +58,7 @@ const Blog = () => {
                 </div>
                 <div className="flex items-center gap-2">
                   <User size={12} className="text-gold" />
-                  <span>Admin</span>
+                  <span>{post.author}</span>
                 </div>
               </div>
 
@@ -74,11 +74,12 @@ const Blog = () => {
                 Read More <ArrowRight size={14} />
               </button> */}
               <Link
-                to="https://www.linkedin.com/posts/a-square-studio_asquarestudio-architecturedesign-interiordesign-activity-7455199229955715072-26Ak?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB6Wv8wBWwAHTr6n_kHN-3qO3unxKsh8nzU"
-                className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
-              >
-                Read More <ArrowRight size={12} />
-              </Link>
+  to={`/blog/${post.slug}`}
+  aria-label={`Read article: ${post.title}`}
+  className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
+>
+  Read article <ArrowRight size={12} />
+</Link>
             </motion.div>
           ))}
         </div>

@@ -174,7 +174,7 @@ const ShowroomDesign = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/showroom-design"
+          href="https://asquarestudios.com/showroom-design/"
         />
         <meta
           property="og:title"
@@ -187,7 +187,7 @@ const ShowroomDesign = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/showroom-design"
+          content="https://asquarestudios.com/showroom-design/"
         />
         <meta
           property="og:image"
@@ -238,7 +238,7 @@ const ShowroomDesign = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Showroom Design",
-                item: "https://asquarestudios.com/showroom-design",
+                item: "https://asquarestudios.com/showroom-design/",
               },
             ],
           })}

@@ -168,7 +168,7 @@ const Visualization3D = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/3d-visualization"
+          href="https://asquarestudios.com/3d-visualization/"
         />
         <meta
           property="og:title"
@@ -181,7 +181,7 @@ const Visualization3D = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/3d-visualization"
+          content="https://asquarestudios.com/3d-visualization/"
         />
         <meta
           property="og:image"
@@ -232,7 +232,7 @@ const Visualization3D = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "3D Visualization",
-                item: "https://asquarestudios.com/3d-visualization",
+                item: "https://asquarestudios.com/3d-visualization/",
               },
             ],
           })}

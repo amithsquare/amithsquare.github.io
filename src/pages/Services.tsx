@@ -16,7 +16,7 @@ const Services = () => {
           name="description"
           content="Architectural design, interior design, turnkey projects, 3D visualization, and renovation services from A Square Studio, serving clients across India."
         />
-        <link rel="canonical" href="https://asquarestudios.com/services" />
+        <link rel="canonical" href="https://asquarestudios.com/services/" />
       </Helmet>
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-16 md:mb-32 mt-18">

@@ -54,7 +54,7 @@ const ProjectDetail = () => {
         />
         <link
           rel="canonical"
-          href={`https://asquarestudios.com/projects/${project.slug}`}
+          href={`https://asquarestudios.com/projects/${project.slug}/`}
         />
       </Helmet>
       {/* Header */}

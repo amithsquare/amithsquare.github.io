@@ -56,7 +56,7 @@ const About = () => {
           name="description"
           content="Meet A Square Studio - an architectural and interior design firm serving New Delhi, Gwalior & Indore, dedicated to sustainable, functional, and beautiful spaces."
         />
-        <link rel="canonical" href="https://asquarestudios.com/about" />
+        <link rel="canonical" href="https://asquarestudios.com/about/" />
       </Helmet>
       {/* Hero Section */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-16 md:mb-32 mt-18">

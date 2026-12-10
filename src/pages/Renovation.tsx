@@ -180,7 +180,7 @@ const Renovation = () => {
           name="description"
           content="A Square Studio provides renovation and remodeling services for residential and commercial spaces, including design, planning, interior upgrades and execution across India."
         />
-        <link rel="canonical" href="https://asquarestudios.com/renovation" />
+        <link rel="canonical" href="https://asquarestudios.com/renovation/" />
         <meta
           property="og:title"
           content="Renovation & Remodeling Services | A Square Studio"
@@ -192,7 +192,7 @@ const Renovation = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/renovation"
+          content="https://asquarestudios.com/renovation/"
         />
         <meta
           property="og:image"
@@ -243,7 +243,7 @@ const Renovation = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Renovation & Remodeling",
-                item: "https://asquarestudios.com/renovation",
+                item: "https://asquarestudios.com/renovation/",
               },
             ],
           })}

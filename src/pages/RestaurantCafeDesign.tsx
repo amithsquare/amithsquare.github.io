@@ -172,7 +172,7 @@ const RestaurantCafeDesign = () => {
         />
         <link
           rel="canonical"
-          href="https://asquarestudios.com/restaurant-cafe-design"
+          href="https://asquarestudios.com/restaurant-cafe-design/"
         />
         <meta
           property="og:title"
@@ -185,7 +185,7 @@ const RestaurantCafeDesign = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://asquarestudios.com/restaurant-cafe-design"
+          content="https://asquarestudios.com/restaurant-cafe-design/"
         />
         <meta
           property="og:image"
@@ -236,7 +236,7 @@ const RestaurantCafeDesign = () => {
                 "@type": "ListItem",
                 position: 2,
                 name: "Restaurant & Cafe Design",
-                item: "https://asquarestudios.com/restaurant-cafe-design",
+                item: "https://asquarestudios.com/restaurant-cafe-design/",
               },
             ],
           })}

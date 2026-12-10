@@ -3,12 +3,7 @@ export interface Project {
   slug: string;
   name: string;
   location: string;
-  type:
-    | "Residential"
-    | "Commercial"
-    | "Interior"
-    | "Renovation"
-    | "Farmhouse";
+  type: "Residential" | "Commercial" | "Interior" | "Renovation" | "Farmhouse";
   image: string;
   description: string;
   areaSize: string;
@@ -33,10 +28,21 @@ export interface Testimonial {
   content: string;
 }
 
+export type BlogBlock =
+  | { type: "p"; text: string }
+  | { type: "h2"; text: string }
+  | { type: "ul"; items: string[] };
+
 export interface BlogPost {
   id: string;
+  slug: string;
   title: string;
+  description: string;
   excerpt: string;
+  author: string;
   date: string;
+  datePublished: string;
+  dateModified?: string;
   image: string;
+  body: BlogBlock[];
 }

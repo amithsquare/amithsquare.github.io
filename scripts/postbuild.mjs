@@ -26,7 +26,7 @@ function addPageMetadata(html, route) {
     throw new Error(`Missing SEO metadata for route: ${route}`);
   }
 
-  const canonical = route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}`;
+  const canonical = route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}/`;
 
   // Remove generic or previously defined metadata.
   let updatedHtml = html

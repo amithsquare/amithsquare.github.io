@@ -181,31 +181,91 @@ export const TESTIMONIALS: Testimonial[] = [
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: "1",
-    title: "Modern Architecture Trends 2024",
+    slug: "turnkey-farmhouse-contract-checklist",
+    title: "Turnkey Farmhouse Contract Checklist",
+    description:
+      "What a turnkey farmhouse contract should include: scope of work, payment milestones, timelines, approvals, utilities and warranty.",
     excerpt:
-      "Discover the latest trends in sustainable and minimalist architectural design for the coming year.",
-    date: "March 15, 2024",
-    image:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+      "A practical checklist of what to confirm in a turnkey farmhouse contract before you sign.",
+    author: "Amit Singh Rathore",
+    date: "December 9, 2026",
+    datePublished: "2026-12-09",
+    // TEMPORARY: replace with his own farmhouse photo imported at the top of this file
+    image: "src/assets/farmhouse.webp",
+        body: [
+      {
+        type: "p",
+        text: "A strong contract is the foundation of a smooth turnkey farmhouse project. Here are the questions to settle before you sign.",
+      },
+      { type: "h2", text: "What is included in a turnkey farmhouse construction contract?" },
+      {
+        type: "p",
+        text: "A clear scope of work defines every service and responsibility covered by the construction agreement. It should specify architectural design, structural planning, civil construction, electrical work, plumbing, interior design, landscaping and finishing. It should also mention construction materials, quality standards, project specifications and final deliverables. Before hiring a turnkey farmhouse construction company, ensure that all included services and exclusions are documented to avoid unexpected costs or misunderstandings during construction.",
+      },
+      { type: "h2", text: "How does the payment schedule work in turnkey farmhouse construction?" },
+      {
+        type: "p",
+        text: "A well-defined farmhouse construction agreement should include a transparent payment schedule linked to project milestones rather than relying entirely on advance payments. Payments may be divided across architectural planning, foundation work, structural construction, roofing, electrical and plumbing installations, finishing and final handover. Make sure the total farmhouse construction cost, advance payment, milestone amounts and additional expense conditions are clearly mentioned in the contract.",
+      },
+      { type: "h2", text: "How long does it take to complete farmhouse construction?" },
+      {
+        type: "p",
+        text: "The construction timeline depends on the farmhouse size, architectural design, site conditions, material availability and project complexity. A turnkey farmhouse construction contract should specify the expected project completion date, construction stages and deadlines. It should also explain how unexpected delays will be handled and whether compensation or penalties apply when delays are attributable to the contractor. A realistic construction schedule helps property owners monitor progress and plan their farmhouse project effectively.",
+      },
+      { type: "h2", text: "What permissions are required for farmhouse construction in India?" },
+      {
+        type: "p",
+        text: "Before starting construction, property owners should verify the land-use classification and applicable local building regulations. Depending on the location, farmhouse construction may require land-use permissions, building plan approvals and other statutory clearances. The construction agreement should clearly state whether the architect or turnkey construction company will prepare drawings, coordinate applications and assist in obtaining approvals. Always verify the applicable requirements with the relevant local authority before beginning construction.",
+      },
+      { type: "h2", text: "What should you check before starting farmhouse construction?" },
+      {
+        type: "p",
+        text: "Before developing a farmhouse, evaluate the property's legal documentation, land accessibility, soil conditions, drainage and site suitability. You should also confirm the availability of essential utilities, including electricity, water supply, sewage management and road access. A farmhouse construction agreement should clarify responsibilities for land levelling, soil testing, site preparation and utility connections. Proper site assessment helps prevent unexpected expenses and construction difficulties later.",
+      },
+      { type: "h2", text: "Does turnkey farmhouse construction include a warranty?" },
+      {
+        type: "p",
+        text: "Warranty coverage depends on the contractor's agreement and the services provided. Before signing a farmhouse construction contract, clarify the warranty period and coverage for structural defects, waterproofing, plumbing, electrical installations and workmanship. The agreement should also explain how construction defects will be reported, who will be responsible for repairs and what exclusions apply. Written warranty terms provide greater clarity and help protect property owners after project completion.",
+      },
+      { type: "h2", text: "Can you inspect your farmhouse during construction?" },
+      {
+        type: "p",
+        text: "Yes, property owners should establish inspection rights in their construction agreement. Regular site inspections help ensure that the construction work follows approved architectural drawings, structural specifications and agreed quality standards. Important inspection stages include foundation work, reinforcement, concrete work, waterproofing, electrical installations, plumbing and final finishing. You can also appoint an architect or independent construction consultant to review the project's progress and workmanship before approving milestone payments.",
+      },
+      { type: "h2", text: "What happens if a farmhouse construction contractor does not follow the agreement?" },
+      {
+        type: "p",
+        text: "Disagreements may arise over construction costs, project delays, material quality, additional work or incomplete deliverables. A properly drafted farmhouse construction agreement should explain how disputes will be resolved through written communication, negotiation, mediation or arbitration, where applicable. It should also specify the responsibilities of both parties, applicable legal jurisdiction and procedures for handling contractual breaches. Clearly documented terms can reduce misunderstandings and protect both the property owner and contractor.",
+      },
+      { type: "h2", text: "What should you check before signing a turnkey farmhouse construction agreement?" },
+      {
+        type: "p",
+        text: "Review the complete contract carefully and make sure it covers the project scope, construction cost, payment milestones, completion timeline, material specifications, statutory approvals, warranty coverage and inspection rights. Confirm that all architectural drawings, design specifications and agreed modifications are attached to the agreement. Most importantly, ensure that every verbal commitment made by the farmhouse architect or construction contractor is documented in writing. A transparent agreement helps establish clear expectations and supports a smoother farmhouse construction experience.",
+      },
+      {
+        type: "p",
+        text: "This is general guidance, not legal advice. Have a lawyer review the final agreement before you sign.",
+      },
+    ],
   },
-  {
-    id: "2",
-    title: "Small Space Design Ideas",
-    excerpt:
-      "How to make the most of your urban apartment with clever interior design and space optimization.",
-    date: "February 28, 2024",
-    image:
-      "https://images.unsplash.com/photo-1505691938895-1758d7eaa511?auto=format&fit=crop&q=80&w=800",
-  },
-  {
-    id: "3",
-    title: "Luxury Interior Tips",
-    excerpt:
-      "Simple ways to add a touch of luxury to your home without a complete renovation.",
-    date: "January 10, 2024",
-    image:
-      "https://images.unsplash.com/photo-1616486341351-79b52722e780?auto=format&fit=crop&q=80&w=800",
-  },
+  // {
+  //   id: "2",
+  //   title: "Small Space Design Ideas",
+  //   excerpt:
+  //     "How to make the most of your urban apartment with clever interior design and space optimization.",
+  //   date: "February 28, 2024",
+  //   image:
+  //     "https://images.unsplash.com/photo-1505691938895-1758d7eaa511?auto=format&fit=crop&q=80&w=800",
+  // },
+  // {
+  //   id: "3",
+  //   title: "Luxury Interior Tips",
+  //   excerpt:
+  //     "Simple ways to add a touch of luxury to your home without a complete renovation.",
+  //   date: "January 10, 2024",
+  //   image:
+  //     "https://images.unsplash.com/photo-1616486341351-79b52722e780?auto=format&fit=crop&q=80&w=800",
+  // },
 ];
 
 export const FAQS = [
