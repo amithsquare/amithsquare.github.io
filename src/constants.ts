@@ -2,7 +2,7 @@ import akash_apartment_residential_design_gurugram from "../src/assets/akash_apa
 import anaisha_girls_hostel from "../src/assets/anaisha_girls_hostel.webp";
 import it_company_office_interior_design_noida from "../src/assets/it_company_office_interior_design_noida.webp";
 import { BlogPost, Project, Service, Testimonial } from "./types";
-
+import farmhouse from "./assets/farmhouse.webp";
 export const PROJECTS: Project[] = [
   {
     id: "1",
@@ -191,7 +191,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "December 9, 2026",
     datePublished: "2026-12-09",
     // TEMPORARY: replace with his own farmhouse photo imported at the top of this file
-    image: "src/assets/farmhouse.webp",
+    image: farmhouse,
         body: [
       {
         type: "p",
