@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
-import { Helmet } from "react-helmet-async";
+import { Head as Helmet } from "vite-react-ssg";
 import ProjectCard from "../components/ProjectCard";
 import SectionHeading from "../components/SectionHeading";
 import { PROJECTS } from "../constants";
@@ -31,6 +31,7 @@ const Projects = () => {
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-10 md:mb-20 mt-18">
         <SectionHeading
+        as="h1"
           subtitle="Our Portfolio"
           title="Architectural Masterpieces"
         />

@@ -1,7 +1,7 @@
 import { ArrowRight, Box, Building2, Eye, Home } from "lucide-react";
 import { motion } from "motion/react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import SectionHeading from "../components/SectionHeading";
 import WhatsAppCTA from "../components/WhatsAppCTA";
 import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
@@ -170,35 +170,7 @@ const Visualization3D = () => {
           rel="canonical"
           href="https://asquarestudios.com/3d-visualization/"
         />
-        <meta
-          property="og:title"
-          content="3D Architectural Visualization & Rendering Services | A Square Studio"
-        />
-        <meta
-          property="og:description"
-          content="3D architectural visualization and rendering services from A Square Studio."
-        />
-        <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://asquarestudios.com/3d-visualization/"
-        />
-        <meta
-          property="og:image"
-          content="https://asquarestudios.com/og-image.jpg"
-        />
-        <meta
-          name="twitter:title"
-          content="Architectural Design Services | A Square Studio"
-        />
-        <meta
-          name="twitter:description"
-          content="Architectural design, planning, drawings, visualization, and execution coordination from A Square Studio."
-        />
-        <meta
-          name="twitter:image"
-          content="https://asquarestudios.com/og-image.jpg"
-        />
+
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
@@ -488,7 +460,6 @@ const Visualization3D = () => {
             <Link
               to="/contact"
               className="border border-primary/70 text-primary px-10 py-4 text-xs uppercase tracking-widest font-bold hover:bg-primary hover:text-secondary transition-all duration-500"
-             
             >
               Get in Touch
             </Link>

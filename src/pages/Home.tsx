@@ -1,7 +1,7 @@
 import { ArrowRight, Quote } from "lucide-react";
 import { motion } from "motion/react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import studioVideo from "../assets/Architect Motion.mp4";
 import ProjectCard from "../components/ProjectCard";
 import SectionHeading from "../components/SectionHeading";
@@ -13,49 +13,12 @@ const Home = () => {
   return (
     <div className="bg-background homepage w-full min-w-0">
       <Helmet>
+        <title>
+          A Square Studio | Architects, Interior & Farmhouse Design in India
+        </title>
         <meta
           name="description"
           content="A Square Studio provides architectural design, interior design, farmhouse architecture and turnkey project solutions across India, with a focus on New Delhi, Gwalior and Indore."
-        />
-        <meta
-          property="og:title"
-          content="A Square Studio | Architecture & Interior Design"
-        />
-        <meta
-          property="og:description"
-          content="Innovative architectural and interior design solutions across New Delhi, Gwalior & Indore."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://asquarestudios.com/" />
-        <meta
-          property="og:image"
-          content="https://asquarestudios.com/og-image.jpg"
-        />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta
-          name="twitter:title"
-          content="Architectural Design Services | A Square Studio"
-        />
-        <meta
-          name="twitter:description"
-          content="Architectural design, planning, drawings, visualization, and execution coordination from A Square Studio."
-        />
-        <meta
-          name="twitter:image"
-          content="https://asquarestudios.com/og-image.jpg"
-        />
-        <meta
-          name="twitter:title"
-          content="A Square Studio | Architecture & Interior Design"
-        />
-        <meta
-          name="twitter:description"
-          content="Innovative architectural and interior design solutions across New Delhi, Gwalior & Indore."
-        />
-        <meta
-          name="twitter:image"
-          content="https://asquarestudios.com/og-image.jpg"
         />
         <link rel="canonical" href="https://asquarestudios.com/" />
       </Helmet>

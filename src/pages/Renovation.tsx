@@ -1,10 +1,16 @@
-import { ArrowRight, ClipboardList, Building2, Hammer, Layers } from "lucide-react";
+import {
+    ArrowRight,
+    Building2,
+    ClipboardList,
+    Hammer,
+    Layers,
+} from "lucide-react";
 import { motion } from "motion/react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import SectionHeading from "../components/SectionHeading";
 import WhatsAppCTA from "../components/WhatsAppCTA";
- import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
+import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
 
 const fadeIn = {
   initial: { opacity: 0, y: 30 },
@@ -181,35 +187,7 @@ const Renovation = () => {
           content="A Square Studio provides renovation and remodeling services for residential and commercial spaces, including design, planning, interior upgrades and execution across India."
         />
         <link rel="canonical" href="https://asquarestudios.com/renovation/" />
-        <meta
-          property="og:title"
-          content="Renovation & Remodeling Services | A Square Studio"
-        />
-        <meta
-          property="og:description"
-          content="Renovation and remodeling services for residential and commercial spaces from A Square Studio."
-        />
-        <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://asquarestudios.com/renovation/"
-        />
-        <meta
-          property="og:image"
-          content="https://asquarestudios.com/og-image.jpg"
-        />
-        <meta
-  name="twitter:title"
-  content="Architectural Design Services | A Square Studio"
-/>
-<meta
-  name="twitter:description"
-  content="Architectural design, planning, drawings, visualization, and execution coordination from A Square Studio."
-/>
-<meta
-  name="twitter:image"
-  content="https://asquarestudios.com/og-image.jpg"
-/>
+        
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
@@ -258,9 +236,9 @@ const Renovation = () => {
           as="h1"
         />
         <p className="text-secondary/60 text-lg leading-relaxed max-w-3xl mb-8 md:mb-12">
-          A Square Studio works with existing spaces to rethink layouts,
-          update interiors, improve functionality, and coordinate renovation
-          work - for residential and commercial spaces across India.
+          A Square Studio works with existing spaces to rethink layouts, update
+          interiors, improve functionality, and coordinate renovation work - for
+          residential and commercial spaces across India.
         </p>
         <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
           <Link
@@ -290,11 +268,11 @@ const Renovation = () => {
             title="Renovation Is More Than Decorating"
           />
           <p className="text-secondary/60 text-lg leading-relaxed max-w-3xl">
-            Renovating a space is different from simply decorating it. It
-            starts with understanding what isn't working in an existing
-            space - the layout, the flow, the finishes - and then redesigning
-            it. That can mean architectural alterations, updated interiors,
-            or both, coordinated through to execution.
+            Renovating a space is different from simply decorating it. It starts
+            with understanding what isn't working in an existing space - the
+            layout, the flow, the finishes - and then redesigning it. That can
+            mean architectural alterations, updated interiors, or both,
+            coordinated through to execution.
           </p>
         </div>
       </section>
@@ -453,9 +431,8 @@ const Renovation = () => {
         />
         <p className="text-secondary/60 text-lg leading-relaxed max-w-3xl mx-auto text-center">
           Renovation at A Square Studio is handled alongside architecture,
-          interior design, and execution - giving you a single point of
-          contact for your renovation project, from assessment through to
-          handover.
+          interior design, and execution - giving you a single point of contact
+          for your renovation project, from assessment through to handover.
         </p>
       </section>
 
@@ -503,7 +480,10 @@ const Renovation = () => {
             renovation or remodeling project.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
-            <WhatsAppCTA message={WHATSAPP_MESSAGES.renovation} variant="dark" />
+            <WhatsAppCTA
+              message={WHATSAPP_MESSAGES.renovation}
+              variant="dark"
+            />
             <Link
               to="/contact"
               className="border border-primary/70 text-primary px-10 py-4 text-xs uppercase tracking-widest font-bold hover:bg-primary hover:text-secondary transition-all duration-500"

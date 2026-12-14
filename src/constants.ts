@@ -5,23 +5,35 @@ import { BlogPost, Project, Service, Testimonial } from "./types";
 import farmhouse from "./assets/farmhouse.webp";
 export const PROJECTS: Project[] = [
   {
-    id: "1",
-    slug: "akash-apartment",
-    name: "Akash Appartment",
-    location: "DLF Phase 3, Gurugram",
-    type: "Residential",
-    image: akash_apartment_residential_design_gurugram,
-    description:
-      "A luxurious 5-bedroom villa that blends modern minimalism with traditional Indian elements. The design focuses on open spaces and natural light.",
-    areaSize: "4,500 sq. ft.",
-    year: "2022",
-    materials: ["Italian Marble", "Teak Wood", "Brass Accents", "Glass"],
-    gallery: [
+  id: "1",
+  slug: "akash-apartment",
+  name: "Akash Apartment",
+  location: "DLF Phase 3, Gurugram",
+  type: "Residential",
+  image: akash_apartment_residential_design_gurugram,
+  metaDescription:
+    "Akash Apartment is an urban residential project by A Square Studio, planned for efficient layouts, practical circulation and natural ventilation.",
+  description:
+    "Akash Apartment is envisioned as an urban residential development designed to maximise space utilisation, functionality and everyday comfort. The architectural planning focuses on efficient floor layouts, practical circulation, natural ventilation and optimum utilisation of available built-up space. The project reflects A Square Studio's approach towards practical urban residential design, where spatial efficiency, functional planning and architectural aesthetics come together to create comfortable living environments.",
+  layoutPlanning: [
+    { label: "Entrance & Access", text: "Clearly defined building entrance with convenient access to residential units." },
+    { label: "Living Area", text: "Functional living and dining spaces designed for comfortable everyday use." },
+    { label: "Bedrooms", text: "Private and efficiently planned bedroom spaces with provisions for wardrobes and storage." },
+    { label: "Kitchen", text: "Compact, functional kitchen layout with practical working zones." },
+    { label: "Bathrooms", text: "Strategically positioned to ensure accessibility and plumbing efficiency." },
+    { label: "Balconies & Openings", text: "Designed to encourage daylight and natural ventilation." },
+    { label: "Vertical Circulation", text: "Staircase and lift access connecting residential floors." },
+  ],
+  areaSize: "4,500 sq. ft.",
+  year: "2022",
+  materials: ["Italian Marble", "Teak Wood", "Brass Accents", "Glass"],
+   gallery: [
       "https://images.unsplash.com/photo-1600585154340-be6199f7a096?auto=format&fit=crop&q=80&w=1200",
       "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=1200",
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1200",
     ],
-  },
+},
+  
   {
     id: "2",
     slug: "it-company-noida",

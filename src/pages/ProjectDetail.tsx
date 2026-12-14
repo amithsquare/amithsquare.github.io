@@ -1,15 +1,15 @@
 import {
-  ArrowLeft,
-  ArrowRight,
-  Calendar,
-  Layers,
-  MapPin,
-  Maximize,
+    ArrowLeft,
+    ArrowRight,
+    Calendar,
+    Layers,
+    MapPin,
+    Maximize,
 } from "lucide-react";
 import { motion } from "motion/react";
 import { useEffect } from "react";
-import { Helmet } from "react-helmet-async";
 import { Link, useParams } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import SectionHeading from "../components/SectionHeading";
 import { PROJECTS } from "../constants";
 
@@ -48,10 +48,10 @@ const ProjectDetail = () => {
         <title>
           {project.name} | {project.type} Project | A Square Studio
         </title>
-        <meta
-          name="description"
-          content={`${project.description.slice(0, 155)}`}
-        />
+       <meta
+  name="description"
+  content={project.metaDescription ?? project.description.slice(0, 155)}
+/>
         <link
           rel="canonical"
           href={`https://asquarestudios.com/projects/${project.slug}/`}
@@ -67,7 +67,7 @@ const ProjectDetail = () => {
         </Link>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-end">
-          <SectionHeading subtitle={project.type} title={project.name} />
+          <SectionHeading as="h1" subtitle={project.type} title={project.name} />
           <div className="flex flex-wrap gap-8 md:gap-12 mb-12">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-gold/10 flex items-center justify-center">
@@ -139,6 +139,27 @@ const ProjectDetail = () => {
             <p className="text-secondary/60 text-lg leading-relaxed mb-8">
               {project.description}
             </p>
+            <p className="text-secondary/60 text-lg leading-relaxed mb-8">
+  {project.description}
+</p>
+
+{project.layoutPlanning && (
+  <div className="mt-12">
+    <h3 className="text-secondary text-3xl font-serif mb-8">
+      Layout Planning & Spatial Organisation
+    </h3>
+    <ul className="flex flex-col gap-5">
+      {project.layoutPlanning.map((item) => (
+        <li key={item.label} className="flex items-start gap-3">
+          <div className="w-1.5 h-1.5 bg-gold rounded-full mt-2.5 shrink-0" />
+          <p className="text-secondary/60 text-lg leading-relaxed">
+            <span className="text-secondary">{item.label}:</span> {item.text}
+          </p>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
           </div>
 
           <div className="bg-secondary/5 border border-secondary/10 p-10 h-fit">

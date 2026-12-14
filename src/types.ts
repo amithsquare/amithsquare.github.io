@@ -6,6 +6,8 @@ export interface Project {
   type: "Residential" | "Commercial" | "Interior" | "Renovation" | "Farmhouse";
   image: string;
   description: string;
+  metaDescription?: string;
+  layoutPlanning?: { label: string; text: string }[];
   areaSize: string;
   year: string;
   materials: string[];

@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react"; // Changed from 'motion/react' to 'framer-motion' to match your About page
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import SectionHeading from "../components/SectionHeading";
 import { SERVICES } from "../constants";
 const slugify = (title: string) => title.toLowerCase().replace(/\s+/g, "-");
@@ -21,6 +21,7 @@ const Services = () => {
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-16 md:mb-32 mt-18">
         <SectionHeading
+        as="h1"
           subtitle="Our Expertise"
           title="Comprehensive Design Solutions"
         />

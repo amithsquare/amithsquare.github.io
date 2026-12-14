@@ -1,7 +1,7 @@
 import { ArrowRight, Calendar, User } from "lucide-react";
 import { motion } from "motion/react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import SectionHeading from "../components/SectionHeading";
 import { BLOG_POSTS } from "../constants";
 
@@ -19,6 +19,7 @@ const Blog = () => {
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-20 mt-18">
         <SectionHeading
+        as="h1"
           subtitle="Insights"
           title="Architecture & Design Journal"
         />
@@ -74,12 +75,12 @@ const Blog = () => {
                 Read More <ArrowRight size={14} />
               </button> */}
               <Link
-  to={`/blog/${post.slug}`}
-  aria-label={`Read article: ${post.title}`}
-  className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
->
-  Read article <ArrowRight size={12} />
-</Link>
+                to={`/blog/${post.slug}`}
+                aria-label={`Read article: ${post.title}`}
+                className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
+              >
+                Read article <ArrowRight size={12} />
+              </Link>
             </motion.div>
           ))}
         </div>

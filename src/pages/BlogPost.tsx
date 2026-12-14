@@ -1,7 +1,7 @@
 import { ArrowLeft } from "lucide-react";
 import { useEffect } from "react";
-import { Helmet } from "react-helmet-async";
 import { Link, useParams } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import { BLOG_POSTS } from "../constants";
 
 const SITE_URL = "https://asquarestudios.com";

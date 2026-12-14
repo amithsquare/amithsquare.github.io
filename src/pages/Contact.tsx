@@ -1,25 +1,25 @@
 import emailjs from "@emailjs/browser";
-import { Helmet } from "react-helmet-async";
+import { Head as Helmet } from "vite-react-ssg";
 
 import {
-  Facebook,
-  Instagram,
-  Linkedin,
-  Mail,
-  MapPin,
-  MessageCircle,
-  Phone,
-  Send,
+    Facebook,
+    Instagram,
+    Linkedin,
+    Mail,
+    MapPin,
+    MessageCircle,
+    Phone,
+    Send,
 } from "lucide-react";
 import { motion } from "motion/react";
 import React, { useState } from "react";
 import SectionHeading from "../components/SectionHeading";
 import { FAQS } from "../constants";
 import {
-  buildWhatsAppUrl,
-  PHONE_DISPLAY,
-  PHONE_TEL,
-  WHATSAPP_MESSAGES,
+    buildWhatsAppUrl,
+    PHONE_DISPLAY,
+    PHONE_TEL,
+    WHATSAPP_MESSAGES,
 } from "../lib/whatsapp";
 
 const EMAILJS_SERVICE_ID = "service_2a5iwdm";

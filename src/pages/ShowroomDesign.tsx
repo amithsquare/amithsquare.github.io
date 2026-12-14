@@ -1,17 +1,17 @@
 import {
-  ArrowRight,
-  Building2,
-  ClipboardCheck,
-  Compass,
-  Palette,
-  Video,
+    ArrowRight,
+    Building2,
+    ClipboardCheck,
+    Compass,
+    Palette,
+    Video,
 } from "lucide-react";
 import { motion } from "motion/react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import { Head as Helmet } from "vite-react-ssg";
 import SectionHeading from "../components/SectionHeading";
 import WhatsAppCTA from "../components/WhatsAppCTA";
- import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
+import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
 
 const fadeIn = {
   initial: { opacity: 0, y: 30 },
@@ -176,35 +176,7 @@ const ShowroomDesign = () => {
           rel="canonical"
           href="https://asquarestudios.com/showroom-design/"
         />
-        <meta
-          property="og:title"
-          content="Showroom Architecture & Interior Design | A Square Studio"
-        />
-        <meta
-          property="og:description"
-          content="Showroom architecture, interior design, and turnkey execution from A Square Studio."
-        />
-        <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://asquarestudios.com/showroom-design/"
-        />
-        <meta
-          property="og:image"
-          content="https://asquarestudios.com/og-image.jpg"
-        />
-        <meta
-          name="twitter:title"
-          content="Architectural Design Services | A Square Studio"
-        />
-        <meta
-          name="twitter:description"
-          content="Architectural design, planning, drawings, visualization, and execution coordination from A Square Studio."
-        />
-        <meta
-          name="twitter:image"
-          content="https://asquarestudios.com/og-image.jpg"
-        />
+        
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",

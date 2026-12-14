@@ -1,6 +1,6 @@
 import { Award, CheckCircle2, Eye, Target } from "lucide-react";
 import { motion } from "motion/react";
-import { Helmet } from "react-helmet-async";
+import { Head as Helmet } from "vite-react-ssg";
 
 import AmitImg from "../assets/Amit.webp";
 import AditiImg from "../assets/Ar.Aditi-Saxena.webp";
@@ -67,6 +67,7 @@ const About = () => {
             transition={{ duration: 1 }}
           >
             <SectionHeading
+            as="h1"
               subtitle="About A Square Studio"
               title="Defining Modern Architecture"
             />

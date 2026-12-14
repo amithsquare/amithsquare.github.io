@@ -16,8 +16,8 @@
     "description": "Explore A Square Studio's portfolio of residential, commercial, and interior design projects across New Delhi, Gwalior & Indore."
   },
   "/projects/akash-apartment": {
-    "title": "Akash Appartment | Residential Project | A Square Studio",
-    "description": "A luxurious 5-bedroom villa that blends modern minimalism with traditional Indian elements. The design focuses on open spaces and natural light."
+    "title": "Akash Apartment | Residential Project | A Square Studio",
+    "description": "Akash Apartment is an urban residential project by A Square Studio, planned for efficient layouts, practical circulation and natural ventilation."
   },
   "/projects/it-company-noida": {
     "title": "IT Company | Commercial Project | A Square Studio",
@@ -35,7 +35,6 @@
     "title": "Blog | Architecture & Design Insights | A Square Studio",
     "description": "Insights on modern architecture, interior design trends, and studio news from A Square Studio."
   },
-  
 
   "/contact": {
     "title": "Contact Us | A Square Studio",
