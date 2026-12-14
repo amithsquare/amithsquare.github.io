@@ -1,39 +1,60 @@
 import akash_apartment_residential_design_gurugram from "../src/assets/akash_apartment_residential_design_gurugram.webp";
 import anaisha_girls_hostel from "../src/assets/anaisha_girls_hostel.webp";
 import it_company_office_interior_design_noida from "../src/assets/it_company_office_interior_design_noida.webp";
+import akash_apartment_room from "./assets/akash_apartment_room.webp";
+import anaisha_hostel_room from "./assets/anaisha_girls_hostel_gwalior_room.webp";
+import anaisha_hostel_room1 from "./assets/anaisha_girls_hostel_gwalior_room1.webp";
 import { BlogPost, Project, Service, Testimonial } from "./types";
+
 import farmhouse from "./assets/farmhouse.webp";
 export const PROJECTS: Project[] = [
   {
-  id: "1",
-  slug: "akash-apartment",
-  name: "Akash Apartment",
-  location: "DLF Phase 3, Gurugram",
-  type: "Residential",
-  image: akash_apartment_residential_design_gurugram,
-  metaDescription:
-    "Akash Apartment is an urban residential project by A Square Studio, planned for efficient layouts, practical circulation and natural ventilation.",
-  description:
-    "Akash Apartment is envisioned as an urban residential development designed to maximise space utilisation, functionality and everyday comfort. The architectural planning focuses on efficient floor layouts, practical circulation, natural ventilation and optimum utilisation of available built-up space. The project reflects A Square Studio's approach towards practical urban residential design, where spatial efficiency, functional planning and architectural aesthetics come together to create comfortable living environments.",
-  layoutPlanning: [
-    { label: "Entrance & Access", text: "Clearly defined building entrance with convenient access to residential units." },
-    { label: "Living Area", text: "Functional living and dining spaces designed for comfortable everyday use." },
-    { label: "Bedrooms", text: "Private and efficiently planned bedroom spaces with provisions for wardrobes and storage." },
-    { label: "Kitchen", text: "Compact, functional kitchen layout with practical working zones." },
-    { label: "Bathrooms", text: "Strategically positioned to ensure accessibility and plumbing efficiency." },
-    { label: "Balconies & Openings", text: "Designed to encourage daylight and natural ventilation." },
-    { label: "Vertical Circulation", text: "Staircase and lift access connecting residential floors." },
-  ],
-  areaSize: "4,500 sq. ft.",
-  year: "2022",
-  materials: ["Italian Marble", "Teak Wood", "Brass Accents", "Glass"],
-   gallery: [
-      "https://images.unsplash.com/photo-1600585154340-be6199f7a096?auto=format&fit=crop&q=80&w=1200",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=1200",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1200",
+    id: "1",
+    slug: "akash-apartment",
+    name: "Akash Apartment",
+    location: "DLF Phase 3, Gurugram",
+    type: "Residential",
+    image: akash_apartment_residential_design_gurugram,
+    metaDescription:
+      "Akash Apartment is an urban residential project by A Square Studio, planned for efficient layouts, practical circulation and natural ventilation.",
+    description:
+      "Akash Apartment is envisioned as an urban residential development designed to maximise space utilisation, functionality and everyday comfort. The architectural planning focuses on efficient floor layouts, practical circulation, natural ventilation and optimum utilisation of available built-up space. The project reflects A Square Studio's approach towards practical urban residential design, where spatial efficiency, functional planning and architectural aesthetics come together to create comfortable living environments.",
+    layoutPlanning: [
+      {
+        label: "Entrance & Access",
+        text: "Clearly defined building entrance with convenient access to residential units.",
+      },
+      {
+        label: "Living Area",
+        text: "Functional living and dining spaces designed for comfortable everyday use.",
+      },
+      {
+        label: "Bedrooms",
+        text: "Private and efficiently planned bedroom spaces with provisions for wardrobes and storage.",
+      },
+      {
+        label: "Kitchen",
+        text: "Compact, functional kitchen layout with practical working zones.",
+      },
+      {
+        label: "Bathrooms",
+        text: "Strategically positioned to ensure accessibility and plumbing efficiency.",
+      },
+      {
+        label: "Balconies & Openings",
+        text: "Designed to encourage daylight and natural ventilation.",
+      },
+      {
+        label: "Vertical Circulation",
+        text: "Staircase and lift access connecting residential floors.",
+      },
     ],
-},
-  
+    areaSize: "4,500 sq. ft.",
+    year: "2022",
+    materials: ["Italian Marble", "Teak Wood", "Brass Accents", "Glass"],
+    gallery: [akash_apartment_room],
+  },
+
   {
     id: "2",
     slug: "it-company-noida",
@@ -81,10 +102,7 @@ export const PROJECTS: Project[] = [
     areaSize: "1,500 sq. ft.",
     year: "2021",
     materials: ["Lime Plaster", "Reclaimed Wood", "Terracotta", "Wrought Iron"],
-    gallery: [
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1200",
-      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=1200",
-    ],
+    gallery: [anaisha_hostel_room, anaisha_hostel_room1],
   },
 ];
 
@@ -204,52 +222,79 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-12-09",
     // TEMPORARY: replace with his own farmhouse photo imported at the top of this file
     image: farmhouse,
-        body: [
+    body: [
       {
         type: "p",
         text: "A strong contract is the foundation of a smooth turnkey farmhouse project. Here are the questions to settle before you sign.",
       },
-      { type: "h2", text: "What is included in a turnkey farmhouse construction contract?" },
+      {
+        type: "h2",
+        text: "What is included in a turnkey farmhouse construction contract?",
+      },
       {
         type: "p",
         text: "A clear scope of work defines every service and responsibility covered by the construction agreement. It should specify architectural design, structural planning, civil construction, electrical work, plumbing, interior design, landscaping and finishing. It should also mention construction materials, quality standards, project specifications and final deliverables. Before hiring a turnkey farmhouse construction company, ensure that all included services and exclusions are documented to avoid unexpected costs or misunderstandings during construction.",
       },
-      { type: "h2", text: "How does the payment schedule work in turnkey farmhouse construction?" },
+      {
+        type: "h2",
+        text: "How does the payment schedule work in turnkey farmhouse construction?",
+      },
       {
         type: "p",
         text: "A well-defined farmhouse construction agreement should include a transparent payment schedule linked to project milestones rather than relying entirely on advance payments. Payments may be divided across architectural planning, foundation work, structural construction, roofing, electrical and plumbing installations, finishing and final handover. Make sure the total farmhouse construction cost, advance payment, milestone amounts and additional expense conditions are clearly mentioned in the contract.",
       },
-      { type: "h2", text: "How long does it take to complete farmhouse construction?" },
+      {
+        type: "h2",
+        text: "How long does it take to complete farmhouse construction?",
+      },
       {
         type: "p",
         text: "The construction timeline depends on the farmhouse size, architectural design, site conditions, material availability and project complexity. A turnkey farmhouse construction contract should specify the expected project completion date, construction stages and deadlines. It should also explain how unexpected delays will be handled and whether compensation or penalties apply when delays are attributable to the contractor. A realistic construction schedule helps property owners monitor progress and plan their farmhouse project effectively.",
       },
-      { type: "h2", text: "What permissions are required for farmhouse construction in India?" },
+      {
+        type: "h2",
+        text: "What permissions are required for farmhouse construction in India?",
+      },
       {
         type: "p",
         text: "Before starting construction, property owners should verify the land-use classification and applicable local building regulations. Depending on the location, farmhouse construction may require land-use permissions, building plan approvals and other statutory clearances. The construction agreement should clearly state whether the architect or turnkey construction company will prepare drawings, coordinate applications and assist in obtaining approvals. Always verify the applicable requirements with the relevant local authority before beginning construction.",
       },
-      { type: "h2", text: "What should you check before starting farmhouse construction?" },
+      {
+        type: "h2",
+        text: "What should you check before starting farmhouse construction?",
+      },
       {
         type: "p",
         text: "Before developing a farmhouse, evaluate the property's legal documentation, land accessibility, soil conditions, drainage and site suitability. You should also confirm the availability of essential utilities, including electricity, water supply, sewage management and road access. A farmhouse construction agreement should clarify responsibilities for land levelling, soil testing, site preparation and utility connections. Proper site assessment helps prevent unexpected expenses and construction difficulties later.",
       },
-      { type: "h2", text: "Does turnkey farmhouse construction include a warranty?" },
+      {
+        type: "h2",
+        text: "Does turnkey farmhouse construction include a warranty?",
+      },
       {
         type: "p",
         text: "Warranty coverage depends on the contractor's agreement and the services provided. Before signing a farmhouse construction contract, clarify the warranty period and coverage for structural defects, waterproofing, plumbing, electrical installations and workmanship. The agreement should also explain how construction defects will be reported, who will be responsible for repairs and what exclusions apply. Written warranty terms provide greater clarity and help protect property owners after project completion.",
       },
-      { type: "h2", text: "Can you inspect your farmhouse during construction?" },
+      {
+        type: "h2",
+        text: "Can you inspect your farmhouse during construction?",
+      },
       {
         type: "p",
         text: "Yes, property owners should establish inspection rights in their construction agreement. Regular site inspections help ensure that the construction work follows approved architectural drawings, structural specifications and agreed quality standards. Important inspection stages include foundation work, reinforcement, concrete work, waterproofing, electrical installations, plumbing and final finishing. You can also appoint an architect or independent construction consultant to review the project's progress and workmanship before approving milestone payments.",
       },
-      { type: "h2", text: "What happens if a farmhouse construction contractor does not follow the agreement?" },
+      {
+        type: "h2",
+        text: "What happens if a farmhouse construction contractor does not follow the agreement?",
+      },
       {
         type: "p",
         text: "Disagreements may arise over construction costs, project delays, material quality, additional work or incomplete deliverables. A properly drafted farmhouse construction agreement should explain how disputes will be resolved through written communication, negotiation, mediation or arbitration, where applicable. It should also specify the responsibilities of both parties, applicable legal jurisdiction and procedures for handling contractual breaches. Clearly documented terms can reduce misunderstandings and protect both the property owner and contractor.",
       },
-      { type: "h2", text: "What should you check before signing a turnkey farmhouse construction agreement?" },
+      {
+        type: "h2",
+        text: "What should you check before signing a turnkey farmhouse construction agreement?",
+      },
       {
         type: "p",
         text: "Review the complete contract carefully and make sure it covers the project scope, construction cost, payment milestones, completion timeline, material specifications, statutory approvals, warranty coverage and inspection rights. Confirm that all architectural drawings, design specifications and agreed modifications are attached to the agreement. Most importantly, ensure that every verbal commitment made by the farmhouse architect or construction contractor is documented in writing. A transparent agreement helps establish clear expectations and supports a smoother farmhouse construction experience.",
