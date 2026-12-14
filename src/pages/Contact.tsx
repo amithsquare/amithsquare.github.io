@@ -162,9 +162,9 @@ const Contact = () => {
             {/* Path A - WhatsApp */}
             <div className="bg-secondary/5 border border-secondary/10 p-8 flex flex-col gap-4">
               <MessageCircle className="text-gold" size={28} />
-              <h3 className="text-secondary text-xl font-serif">
+              <h2 className="text-secondary text-xl font-serif">
                 Prefer to Talk Directly?
-              </h3>
+              </h2>
               <p className="text-secondary/60 text-sm leading-relaxed flex-grow">
                 Chat with us on WhatsApp or give us a call - good for a quick
                 conversation.
@@ -202,9 +202,9 @@ const Contact = () => {
             {/* Path B - Quick Enquiry */}
             <div className="bg-secondary/5 border border-gold/30 p-8 flex flex-col gap-4">
               <Send className="text-gold" size={28} />
-              <h3 className="text-secondary text-xl font-serif">
+              <h2 className="text-secondary text-xl font-serif">
                 Prefer to Send a Quick Note?
-              </h3>
+              </h2>
               <p className="text-secondary/60 text-sm leading-relaxed flex-grow">
                 Send us a quick enquiry below and we'll get back to you.
               </p>
@@ -219,9 +219,9 @@ const Contact = () => {
             {/* Path C - Detailed Enquiry */}
             <div className="bg-secondary/5 border border-secondary/10 p-8 flex flex-col gap-4">
               <Mail className="text-gold" size={28} />
-              <h3 className="text-secondary text-xl font-serif">
+              <h2 className="text-secondary text-xl font-serif">
                 Have Detailed Project Information?
-              </h3>
+              </h2>
               <p className="text-secondary/60 text-sm leading-relaxed flex-grow">
                 Share your project area, location, requirements and other
                 details through our detailed enquiry form.
@@ -316,9 +316,9 @@ const Contact = () => {
               </div>
 
               <div className="pt-8 md:pt-12 border-t border-secondary/10">
-                <h3 className="text-secondary text-xl font-serif mb-6">
+                <h2 className="text-secondary text-xl font-serif mb-6">
                   Follow Our Journey
-                </h3>
+                </h2>
                 <div className="flex items-center gap-4">
                   <a
                     href="https://www.instagram.com/aasquarestudios/"
@@ -347,9 +347,9 @@ const Contact = () => {
 
             {/* Quick Enquiry Form */}
             <div className="lg:col-span-2 bg-secondary/5 border border-secondary/10 p-10 md:p-16">
-              <h3 className="text-secondary text-3xl font-serif mb-8 md:mb-12">
+              <h2 className="text-secondary text-3xl font-serif mb-8 md:mb-12">
                 Send a Quick Enquiry
-              </h3>
+              </h2>
               <form
                 onSubmit={handleSubmit}
                 className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8"
