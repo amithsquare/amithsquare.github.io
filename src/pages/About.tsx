@@ -54,7 +54,7 @@ const About = () => {
         <title>About Us | A Square Studio</title>
         <meta
           name="description"
-          content="Meet A Square Studio - an architectural and interior design firm serving New Delhi, Gwalior & Indore, dedicated to sustainable, functional, and beautiful spaces."
+          content="Meet A Square Studio - an architectural and interior design firm serving New Delhi, Gwalior & Indore, creating sustainable, functional and beautiful spaces."
         />
         <link rel="canonical" href="https://asquarestudios.com/about/" />
       </Helmet>
@@ -67,7 +67,7 @@ const About = () => {
             transition={{ duration: 1 }}
           >
             <SectionHeading
-            as="h1"
+              as="h1"
               subtitle="About A Square Studio"
               title="Defining Modern Architecture"
             />
@@ -127,9 +127,9 @@ const About = () => {
               <div className="w-16 h-16 bg-gold/10 flex items-center justify-center mb-8">
                 <item.icon className="text-gold" size={32} />
               </div>
-              <h3 className="text-secondary text-3xl font-serif mb-6">
+              <h2 className="text-secondary text-3xl font-serif mb-6">
                 {item.title}
-              </h3>
+              </h2>
               <p className="text-secondary/60 text-lg leading-relaxed">
                 {item.text}
               </p>
@@ -159,9 +159,9 @@ const About = () => {
                   size={32}
                 />
               </div>
-              <h4 className="text-secondary text-xl font-serif mb-4 group-hover:text-primary transition-colors">
+              <h3 className="text-secondary text-xl font-serif mb-4 group-hover:text-primary transition-colors">
                 {value.title}
-              </h4>
+              </h3>
               <p className="text-secondary/60 text-sm leading-relaxed group-hover:text-primary/80 transition-colors">
                 {value.desc}
               </p>
@@ -195,9 +195,9 @@ const About = () => {
                   />
                   <div className="absolute inset-0 border border-secondary/10 md:group-hover:border-gold/50 transition-colors duration-500" />
                 </div>
-                <h4 className="text-secondary text-2xl font-serif mb-1">
+                <h3 className="text-secondary text-2xl font-serif mb-1">
                   {member.name}
-                </h4>
+                </h3>
                 <span className="text-gold text-xs uppercase tracking-widest">
                   {member.role}
                 </span>

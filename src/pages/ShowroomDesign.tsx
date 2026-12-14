@@ -450,12 +450,12 @@ const ShowroomDesign = () => {
                 transition={{ duration: 0.8, delay: index * 0.1 }}
                 className="bg-secondary/5 border border-secondary/10 p-8 hover:border-gold/30 transition-all duration-300"
               >
-                <h4 className="text-secondary text-xl font-serif mb-4 flex items-center gap-4">
+                <h3 className="text-secondary text-xl font-serif mb-4 flex items-center gap-4">
                   <span className="text-gold font-mono text-sm">
                     0{index + 1}
                   </span>
                   {faq.q}
-                </h4>
+                </h3>
                 <p className="text-secondary/60 text-base leading-relaxed pl-10">
                   {faq.a}
                 </p>

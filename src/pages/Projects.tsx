@@ -73,7 +73,7 @@ const Projects = () => {
         >
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((project, index) => (
-              <ProjectCard key={project.id} project={project} index={index} />
+              <ProjectCard key={project.id} project={project} index={index} headingLevel="h2"/>
             ))}
           </AnimatePresence>
         </motion.div>

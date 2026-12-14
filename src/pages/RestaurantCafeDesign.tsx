@@ -1,10 +1,10 @@
 import {
-    ArrowRight,
-    Building2,
-    ClipboardCheck,
-    Compass,
-    Palette,
-    Video,
+  ArrowRight,
+  Building2,
+  ClipboardCheck,
+  Compass,
+  Palette,
+  Video,
 } from "lucide-react";
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
@@ -163,9 +163,7 @@ const RestaurantCafeDesign = () => {
   return (
     <div className="pt-16 md:pt-32 bg-background min-h-screen">
       <Helmet>
-        <title>
-          Restaurant & Cafe Architecture & Interior Design | A Square Studio
-        </title>
+        <title>Restaurant & Cafe Architecture & Design | A Square Studio</title>
         <meta
           name="description"
           content="A Square Studio provides restaurant and cafe architecture, interior design, space planning, 3D visualization and turnkey execution across India."
@@ -174,7 +172,7 @@ const RestaurantCafeDesign = () => {
           rel="canonical"
           href="https://asquarestudios.com/restaurant-cafe-design/"
         />
-       
+
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
@@ -383,12 +381,12 @@ const RestaurantCafeDesign = () => {
                 transition={{ duration: 0.8, delay: index * 0.1 }}
                 className="bg-secondary/5 border border-secondary/10 p-8 hover:border-gold/30 transition-all duration-300"
               >
-                <h4 className="text-secondary text-xl font-serif mb-4 flex items-center gap-4">
+                <h3 className="text-secondary text-xl font-serif mb-4 flex items-center gap-4">
                   <span className="text-gold font-mono text-sm">
                     0{index + 1}
                   </span>
                   {faq.q}
-                </h4>
+                </h3>
                 <p className="text-secondary/60 text-base leading-relaxed pl-10">
                   {faq.a}
                 </p>

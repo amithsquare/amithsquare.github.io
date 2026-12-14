@@ -63,9 +63,9 @@ const Blog = () => {
                 </div>
               </div>
 
-              <h3 className="text-secondary text-2xl font-serif mb-4 group-hover:text-gold transition-colors duration-300">
+              <h2 className="text-secondary text-2xl font-serif mb-4 group-hover:text-gold transition-colors duration-300">
                 {post.title}
-              </h3>
+              </h2>
 
               <p className="text-secondary/60 text-sm leading-relaxed mb-8">
                 {post.excerpt}

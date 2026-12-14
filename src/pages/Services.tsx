@@ -10,7 +10,7 @@ const Services = () => {
     <div className="pt-16 md:pt-32 bg-background">
       <Helmet>
         <title>
-          Our Services | Architectural & Interior Design | A Square Studio
+          Architectural & Interior Design Services | A Square Studio
         </title>
         <meta
           name="description"
@@ -21,7 +21,7 @@ const Services = () => {
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-16 md:mb-32 mt-18">
         <SectionHeading
-        as="h1"
+          as="h1"
           subtitle="Our Expertise"
           title="Comprehensive Design Solutions"
         />
@@ -72,9 +72,9 @@ const Services = () => {
                   Service 0{index + 1}
                 </span>
 
-                <h3 className="text-secondary text-4xl md:text-5xl font-serif font-medium mb-4 md:mb-8">
+                <h2 className="text-secondary text-4xl md:text-5xl font-serif font-medium mb-4 md:mb-8">
                   {service.title}
-                </h3>
+                </h2>
 
                 <p className="text-secondary/60 text-lg leading-relaxed mb-6 md:mb-12">
                   {service.description}

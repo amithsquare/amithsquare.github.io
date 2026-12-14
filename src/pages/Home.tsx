@@ -13,12 +13,10 @@ const Home = () => {
   return (
     <div className="bg-background homepage w-full min-w-0">
       <Helmet>
-        <title>
-          A Square Studio | Architects, Interior & Farmhouse Design in India
-        </title>
+        <title>A Square Studio | Architects, Interior & Farmhouse Design</title>
         <meta
           name="description"
-          content="A Square Studio provides architectural design, interior design, farmhouse architecture and turnkey project solutions across India, with a focus on New Delhi, Gwalior and Indore."
+          content="A Square Studio provides architecture, interior design, farmhouse design and turnkey solutions across India, with a focus on New Delhi, Gwalior and Indore."
         />
         <link rel="canonical" href="https://asquarestudios.com/" />
       </Helmet>
@@ -177,7 +175,7 @@ const Home = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {PROJECTS.slice(0, 3).map((project, index) => (
-              <ProjectCard key={project.id} project={project} index={index} />
+              <ProjectCard key={project.id} project={project} index={index} headingLevel="h2" />
             ))}
           </div>
         </div>

@@ -1,9 +1,9 @@
 import {
-    ArrowRight,
-    Building2,
-    ClipboardList,
-    Hammer,
-    Layers,
+  ArrowRight,
+  Building2,
+  ClipboardList,
+  Hammer,
+  Layers,
 } from "lucide-react";
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
@@ -184,10 +184,10 @@ const Renovation = () => {
         <title>Renovation & Remodeling Services | A Square Studio</title>
         <meta
           name="description"
-          content="A Square Studio provides renovation and remodeling services for residential and commercial spaces, including design, planning, interior upgrades and execution across India."
+          content="A Square Studio provides renovation and remodeling for residential and commercial spaces, including design, planning, interior upgrades and execution."
         />
         <link rel="canonical" href="https://asquarestudios.com/renovation/" />
-        
+
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
@@ -454,12 +454,12 @@ const Renovation = () => {
                 transition={{ duration: 0.8, delay: index * 0.1 }}
                 className="bg-secondary/5 border border-secondary/10 p-8 hover:border-gold/30 transition-all duration-300"
               >
-                <h4 className="text-secondary text-xl font-serif mb-4 flex items-center gap-4">
+                <h3 className="text-secondary text-xl font-serif mb-4 flex items-center gap-4">
                   <span className="text-gold font-mono text-sm">
                     0{index + 1}
                   </span>
                   {faq.q}
-                </h4>
+                </h3>
                 <p className="text-secondary/60 text-base leading-relaxed pl-10">
                   {faq.a}
                 </p>

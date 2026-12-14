@@ -133,9 +133,9 @@ const ProjectDetail = () => {
       <section className="py-32 bg-primary/30">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-3 gap-20">
           <div className="lg:col-span-2">
-            <h3 className="text-secondary text-3xl font-serif mb-8">
+            <h2 className="text-secondary text-3xl font-serif mb-8">
               Project Overview
-            </h3>
+            </h2>
             <p className="text-secondary/60 text-lg leading-relaxed mb-8">
               {project.description}
             </p>
@@ -145,9 +145,9 @@ const ProjectDetail = () => {
 
 {project.layoutPlanning && (
   <div className="mt-12">
-    <h3 className="text-secondary text-3xl font-serif mb-8">
+    <h2 className="text-secondary text-3xl font-serif mb-8">
       Layout Planning & Spatial Organisation
-    </h3>
+    </h2>
     <ul className="flex flex-col gap-5">
       {project.layoutPlanning.map((item) => (
         <li key={item.label} className="flex items-start gap-3">
@@ -165,9 +165,9 @@ const ProjectDetail = () => {
           <div className="bg-secondary/5 border border-secondary/10 p-10 h-fit">
             <div className="flex items-center gap-3 mb-8">
               <Layers className="text-gold" size={24} />
-              <h4 className="text-secondary text-xl font-serif">
+              <h3 className="text-secondary text-xl font-serif">
                 Materials Used
-              </h4>
+              </h3>
             </div>
             <ul className="flex flex-col gap-4">
               {project.materials.map((material) => (

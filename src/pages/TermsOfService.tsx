@@ -8,7 +8,7 @@ const TermsOfService = () => {
         <title>Terms of Service | A Square Studio</title>
         <meta
           name="description"
-          content="Terms of Service for using the A Square Studio website."
+          content="Terms of Service for using the A Square Studio website. Please read these terms carefully before using our website, content or services."
         />
         <link
           rel="canonical"
