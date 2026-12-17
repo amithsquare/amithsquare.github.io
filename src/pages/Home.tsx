@@ -121,7 +121,7 @@ const Home = () => {
               />
             </div>
             <div className="absolute -bottom-10 -right-10 w-64 h-64 bg-gold/10 backdrop-blur-xl border border-gold/20 p-8 hidden md:flex flex-col justify-center">
-              <span className="text-gold text-4xl font-serif mb-2">10+</span>
+              <span className="text-gold text-4xl font-serif mb-2">5+</span>
               <span className="text-secondary/60 text-xs uppercase tracking-widest leading-relaxed">
                 Years of Excellence in Architectural Innovation
               </span>
@@ -175,7 +175,12 @@ const Home = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {PROJECTS.slice(0, 3).map((project, index) => (
-              <ProjectCard key={project.id} project={project} index={index} headingLevel="h2" />
+              <ProjectCard
+                key={project.id}
+                project={project}
+                index={index}
+                headingLevel="h2"
+              />
             ))}
           </div>
         </div>

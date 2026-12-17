@@ -8,6 +8,7 @@ import {
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 import { Head as Helmet } from "vite-react-ssg";
+import farmhouseDesign from "../assets/modern_farmhouse_design_new_delhi.webp";
 import SectionHeading from "../components/SectionHeading";
 import WhatsAppCTA from "../components/WhatsAppCTA";
 import { WHATSAPP_MESSAGES } from "../lib/whatsapp";
@@ -118,6 +119,14 @@ const FAQS = [
     a: "Yes - our process begins with a site and requirement analysis so the design responds to your specific plot and its conditions.",
   },
   {
+    q: "What should I consider before designing a farmhouse?",
+    a: "Important considerations include plot size, site conditions, access, orientation, intended use, space requirements, budget and the architectural style you prefer. These factors help determine the overall design approach.",
+  },
+  {
+    q: "What is included in a farmhouse construction project?",
+    a: "The scope depends on the agreed engagement. It may include architectural design, interior design, coordination with execution partners, construction supervision and quality oversight.",
+  },
+  {
     q: "Which locations does A Square Studio serve?",
     a: "We work with clients across India, with active project experience in New Delhi, Gwalior, and Indore.",
   },
@@ -187,7 +196,9 @@ const FarmhouseArchitecture = () => {
           A Square Studio designs and delivers farmhouses across India -
           combining architecture, interior design, and turnkey execution under
           one studio, with priority experience in New Delhi, Gwalior, and
-          Indore.
+          Indore. Whether you are planning a modern farmhouse, a luxury weekend
+          retreat or a traditional countryside residence, we develop designs
+          around your land, requirements and intended use.
         </p>
         <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
           <Link
@@ -214,14 +225,19 @@ const FarmhouseArchitecture = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <SectionHeading
             subtitle="Overview"
-            title="Architecture, Interiors & Execution - One Studio"
+            title="Farmhouse Plot Planning, Bye-Laws & Vastu"
           />
           <p className="text-secondary/60 text-lg leading-relaxed max-w-3xl">
-            A farmhouse project brings together site-responsive architectural
-            planning, considered interior design, and - where landscape and
-            construction are part of the scope - coordinated execution. We work
-            through each of these as one connected process rather than treating
-            design and build as separate, disconnected steps.
+            A successful farmhouse project requires more than an attractive
+            design. It involves understanding the site, planning functional
+            spaces, selecting suitable materials and coordinating the different
+            stages of development.
+          </p>
+          <p className="text-secondary/60 text-lg leading-relaxed max-w-3xl">
+            At A Square Studio, we approach farmhouse design through an
+            integrated process that connects architecture, interiors and
+            execution. Each project is developed according to the client's
+            brief, site conditions, lifestyle requirements and project scope.
           </p>
         </div>
       </section>
@@ -285,6 +301,35 @@ const FarmhouseArchitecture = () => {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* Featured Farmhouse Design */}
+      <section className="py-16 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+        <SectionHeading
+          subtitle="Featured Design"
+          title="A Farmhouse Design by A Square Studio"
+          centered
+        />
+        <motion.figure {...fadeIn} className="max-w-5xl mx-auto">
+          <div className="overflow-hidden border border-secondary/10">
+            <img
+              src={farmhouseDesign}
+              alt="Modern farmhouse design by A Square Studio"
+              width={1600}
+              height={1000}
+              loading="lazy"
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          <figcaption className="mt-6 text-secondary/60 text-base leading-relaxed text-center max-w-3xl mx-auto">
+            A spacious farmhouse designed on a 24,960 sq. ft. (2,774 sq. yd.)
+            plot, featuring a thoughtfully planned ground-floor layout with
+            landscaped open spaces and a curved driveway with dedicated parking.
+            The design includes well-organized bedrooms, spacious living and
+            dining areas, a separate drawing room, and functional service
+            spaces.
+          </figcaption>
+        </motion.figure>
       </section>
 
       {/* Process */}
