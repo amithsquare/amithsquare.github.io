@@ -99,6 +99,14 @@ const PROCESS_STEPS = [
 
 const FAQS = [
   {
+    q: "How much does it cost to build a farmhouse in India?",
+    a: "Farmhouse construction in India typically costs ₹1,600-₹6,000+ per sq. ft., depending on design, materials, location, and quality of finishes. The final cost also depends on landscaping, swimming pools, and other additional features.",
+  },
+  {
+    q: "How long does turnkey farmhouse construction take?",
+    a: "Turnkey farmhouse construction generally takes 6-9 months, depending on the project size, design complexity, material selection, approvals, and site conditions.",
+  },
+  {
     q: "What does a farmhouse architect do?",
     a: "A farmhouse architect plans and designs the layout, structure, and aesthetics of a farmhouse - from site planning and floor plans to elevations and detailed working drawings - tailored to the land and how the space will be used.",
   },
