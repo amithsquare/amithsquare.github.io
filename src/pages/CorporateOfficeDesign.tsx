@@ -147,8 +147,8 @@ const FAQS = [
     a: "Yes, 3D visualization is available to help you review spatial layouts, materials, finishes, and lighting before execution.",
   },
   {
-    q: "Do you provide turnkey office execution?",
-    a: "Yes, we offer turnkey office execution - coordinating design, construction, and site supervision through to handover.",
+    q: "Do you provide turnkey office execution and site supervision?",
+    a: "Yes, A Square Studio provides turnkey office execution, including construction coordination, site supervision, and execution management, ensuring the project is completed according to the approved design and specifications.",
   },
   {
     q: "Do you provide site supervision and execution coordination?",
@@ -157,6 +157,18 @@ const FAQS = [
   {
     q: "Which locations does A Square Studio serve?",
     a: "We work with clients across India, including projects and enquiries from New Delhi, Gwalior, and Indore.",
+  },
+  {
+    q: "How much does corporate office interior design and fit-out cost per sq ft in Delhi NCR?",
+    a: "Corporate office interior design and turnkey fit-out in Delhi NCR typically costs between ₹1,500 and ₹4,500 per sq ft (excluding GST). Basic functional setups start around ₹1,100-₹2,200 per sq ft, mid-range Grade-A corporate offices average ₹2,200-₹4,000 per sq ft, and luxury executive headquarters or Global Capability Centers (GCCs) range from ₹4,000 to ₹6,500+ per sq ft.",
+  },
+  {
+    q: "how long does a turnkey office interior project take ?",
+    a: "A turnkey corporate office interior project typically takes 6 to 16 weeks from initial design kick-off to final handover. Smaller offices (1,500-3,000 sq ft) usually take 4 to 6 weeks, mid-sized spaces (3,000-10,000 sq ft) take 6 to 10 weeks, and large corporate floorplates (10,000-25,000+ sq ft) require 10 to 16+ weeks.",
+  },
+  {
+    q: "what is the difference between design-only consultancy and turnkey office design & build?",
+    a: "In a design-only consultancy, an architect or interior designer creates the layouts, 3D renders, and technical drawings, leaving you to hire, manage, and coordinate separate contractors for civil, MEP, and furniture work. In a turnkey office design & build model, a single partner handles everything end-to-end—from space planning and material procurement to site execution, statutory approvals, and final handover under one consolidated contract.",
   },
 ];
 
