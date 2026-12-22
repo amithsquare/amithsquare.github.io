@@ -10,6 +10,7 @@ import {
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import logo from "../assets/logo.webp";
+import { ADDRESS } from "../constants";
 
 const Footer = () => {
   const [openSection, setOpenSection] = useState<string | null>(null);
@@ -150,7 +151,8 @@ const Footer = () => {
             <li className="flex items-start gap-4">
               <MapPin className="text-gold shrink-0" size={20} />
               <span className="text-secondary/60 text-sm leading-relaxed">
-                Serving New Delhi · Gwalior · Indore
+                {ADDRESS.street}, {ADDRESS.landmark}, {ADDRESS.city}{" "}
+                {ADDRESS.postalCode}
               </span>
             </li>
             <li className="flex items-center gap-4">

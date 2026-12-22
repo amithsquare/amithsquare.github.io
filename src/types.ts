@@ -8,6 +8,7 @@ export interface Project {
   description: string;
   metaDescription?: string;
   layoutPlanning?: { label: string; text: string }[];
+  highlights?: { label: string; text: string }[];
   areaSize: string;
   year: string;
   materials: string[];

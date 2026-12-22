@@ -95,10 +95,32 @@ export const PROJECTS: Project[] = [
     slug: "anaisha-girls-hostel",
     name: "Anaisha Girls Hostel",
     location: "Gwalior",
-    type: "Renovation",
+    type: "Residential",
     image: anaisha_girls_hostel,
+    metaDescription:
+      "Anaisha Girls Hostel in Gwalior is a turnkey residential project by A Square Studio, with well-ventilated rooms, study zones, security and dining spaces.",
     description:
-      "Restoration of a colonial-era bungalow. We preserved the original architecture while integrating modern amenities and structural reinforcements.",
+      "Anaisha Girls Hostel is a bespoke turnkey residential project designed and built by A Square Studios for college students and independent working women. Executed strictly to the client's brief, the project maximises natural light, cross-ventilation and privacy through ergonomic room layouts, integrated storage and dedicated study and work zones. Combined with controlled-access security, utility infrastructure, and inviting dining and common spaces, it provides a safe, functional and contemporary home away from home.",
+    highlights: [
+      {
+        label: "Rooms",
+        text: "Well-ventilated, furnished rooms planned for natural light, cross-ventilation and privacy.",
+      },
+      {
+        label: "Study & Work Zones",
+        text: "Dedicated study and work zones within ergonomic room layouts.",
+      },
+      { label: "Storage", text: "Integrated storage for clutter-free living." },
+      { label: "Security", text: "Controlled-access security." },
+      {
+        label: "Utilities",
+        text: "Utility infrastructure and modern daily essentials.",
+      },
+      {
+        label: "Dining & Common Spaces",
+        text: "Hygienic dining and inviting common spaces.",
+      },
+    ],
     areaSize: "1,500 sq. ft.",
     year: "2021",
     materials: ["Lime Plaster", "Reclaimed Wood", "Terracotta", "Wrought Iron"],
@@ -324,6 +346,13 @@ export const BLOG_POSTS: BlogPost[] = [
   //     "https://images.unsplash.com/photo-1616486341351-79b52722e780?auto=format&fit=crop&q=80&w=800",
   // },
 ];
+
+export const ADDRESS = {
+  street: "D-1, Shanti Kunj Building, Ghitorni",
+  landmark: "Near MCD School",
+  city: "New Delhi",
+  postalCode: "110030",
+} as const;
 
 export const FAQS = [
   {

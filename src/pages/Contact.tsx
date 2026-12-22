@@ -2,24 +2,24 @@ import emailjs from "@emailjs/browser";
 import { Head as Helmet } from "vite-react-ssg";
 
 import {
-    Facebook,
-    Instagram,
-    Linkedin,
-    Mail,
-    MapPin,
-    MessageCircle,
-    Phone,
-    Send,
+  Facebook,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+  Send,
 } from "lucide-react";
 import { motion } from "motion/react";
 import React, { useState } from "react";
 import SectionHeading from "../components/SectionHeading";
-import { FAQS } from "../constants";
+import { ADDRESS, FAQS } from "../constants";
 import {
-    buildWhatsAppUrl,
-    PHONE_DISPLAY,
-    PHONE_TEL,
-    WHATSAPP_MESSAGES,
+  buildWhatsAppUrl,
+  PHONE_DISPLAY,
+  PHONE_TEL,
+  WHATSAPP_MESSAGES,
 } from "../lib/whatsapp";
 
 const EMAILJS_SERVICE_ID = "service_2a5iwdm";
@@ -254,10 +254,15 @@ const Contact = () => {
                   </div>
                   <div className="flex flex-col">
                     <span className="text-secondary/40 text-[10px] uppercase tracking-widest mb-1">
-                      Serving Clients Across India
+                      Visit Our Studio
                     </span>
-                    <span className="text-secondary text-lg font-serif">
-                      Priority Locations: New Delhi, Gwalior &amp; Indore
+                    <address className="text-secondary text-lg font-serif not-italic">
+                      {ADDRESS.street}, {ADDRESS.landmark}
+                      <br />
+                      {ADDRESS.city} {ADDRESS.postalCode}
+                    </address>
+                    <span className="text-secondary/60 text-sm mt-2">
+                      Projects in Delhi NCR (Gurugram) and Gwalior
                     </span>
                   </div>
                 </div>

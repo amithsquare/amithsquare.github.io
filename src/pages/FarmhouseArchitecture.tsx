@@ -144,10 +144,10 @@ const FarmhouseArchitecture = () => {
   return (
     <div className="pt-16 md:pt-32 bg-background min-h-screen">
       <Helmet>
-        <title>Farmhouse Architect & Turnkey Projects | A Square Studio</title>
+        <title>Farmhouse Architect in Delhi NCR | A Square Studio</title>
         <meta
           name="description"
-          content="Farmhouse architecture, interior design and turnkey execution from A Square Studio - serving clients across India, especially in New Delhi, Gwalior & Indore."
+          content="Farmhouse architect in Delhi NCR. A Square Studio designs farmhouses and builds them end to end, from plot planning and bye-laws to interiors and handover."
         />
         <link
           rel="canonical"
@@ -197,7 +197,7 @@ const FarmhouseArchitecture = () => {
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-16 md:mb-32 mt-18">
         <SectionHeading
           subtitle="Farmhouse Projects"
-          title="Farmhouse Architecture & Turnkey Design"
+          title="Farmhouse Architect in Delhi NCR: Design to Handover"
           as="h1"
         />
         <p className="text-secondary/60 text-lg leading-relaxed max-w-3xl mb-8 md:mb-12">

@@ -1,10 +1,10 @@
 import {
-    ArrowLeft,
-    ArrowRight,
-    Calendar,
-    Layers,
-    MapPin,
-    Maximize,
+  ArrowLeft,
+  ArrowRight,
+  Calendar,
+  Layers,
+  MapPin,
+  Maximize,
 } from "lucide-react";
 import { motion } from "motion/react";
 import { useEffect } from "react";
@@ -48,10 +48,10 @@ const ProjectDetail = () => {
         <title>
           {project.name} | {project.type} Project | A Square Studio
         </title>
-       <meta
-  name="description"
-  content={project.metaDescription ?? project.description.slice(0, 155)}
-/>
+        <meta
+          name="description"
+          content={project.metaDescription ?? project.description.slice(0, 155)}
+        />
         <link
           rel="canonical"
           href={`https://asquarestudios.com/projects/${project.slug}/`}
@@ -67,7 +67,11 @@ const ProjectDetail = () => {
         </Link>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-end">
-          <SectionHeading as="h1" subtitle={project.type} title={project.name} />
+          <SectionHeading
+            as="h1"
+            subtitle={project.type}
+            title={project.name}
+          />
           <div className="flex flex-wrap gap-8 md:gap-12 mb-12">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-gold/10 flex items-center justify-center">
@@ -82,30 +86,34 @@ const ProjectDetail = () => {
                 </span>
               </div>
             </div>
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-gold/10 flex items-center justify-center">
-                <Maximize className="text-gold" size={18} />
+            {project.areaSize && (
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 bg-gold/10 flex items-center justify-center">
+                  <Maximize className="text-gold" size={18} />
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-secondary/40 text-[10px] uppercase tracking-widest">
+                    Area Size
+                  </span>
+                  <span className="text-secondary text-sm">
+                    {project.areaSize}
+                  </span>
+                </div>
               </div>
-              <div className="flex flex-col">
-                <span className="text-secondary/40 text-[10px] uppercase tracking-widest">
-                  Area Size
-                </span>
-                <span className="text-secondary text-sm">
-                  {project.areaSize}
-                </span>
+            )}
+            {project.year && (
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 bg-gold/10 flex items-center justify-center">
+                  <Calendar className="text-gold" size={18} />
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-secondary/40 text-[10px] uppercase tracking-widest">
+                    Year
+                  </span>
+                  <span className="text-secondary text-sm">{project.year}</span>
+                </div>
               </div>
-            </div>
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-gold/10 flex items-center justify-center">
-                <Calendar className="text-gold" size={18} />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-secondary/40 text-[10px] uppercase tracking-widest">
-                  Year
-                </span>
-                <span className="text-secondary text-sm">{project.year}</span>
-              </div>
-            </div>
+            )}
           </div>
         </div>
       </section>
@@ -139,27 +147,43 @@ const ProjectDetail = () => {
             <p className="text-secondary/60 text-lg leading-relaxed mb-8">
               {project.description}
             </p>
-            <p className="text-secondary/60 text-lg leading-relaxed mb-8">
-  {project.description}
-</p>
 
-{project.layoutPlanning && (
-  <div className="mt-12">
-    <h2 className="text-secondary text-3xl font-serif mb-8">
-      Layout Planning & Spatial Organisation
-    </h2>
-    <ul className="flex flex-col gap-5">
-      {project.layoutPlanning.map((item) => (
-        <li key={item.label} className="flex items-start gap-3">
-          <div className="w-1.5 h-1.5 bg-gold rounded-full mt-2.5 shrink-0" />
-          <p className="text-secondary/60 text-lg leading-relaxed">
-            <span className="text-secondary">{item.label}:</span> {item.text}
-          </p>
-        </li>
-      ))}
-    </ul>
-  </div>
-)}
+            {project.layoutPlanning && (
+              <div className="mt-12">
+                <h2 className="text-secondary text-3xl font-serif mb-8">
+                  Layout Planning & Spatial Organisation
+                </h2>
+                <ul className="flex flex-col gap-5">
+                  {project.layoutPlanning.map((item) => (
+                    <li key={item.label} className="flex items-start gap-3">
+                      <div className="w-1.5 h-1.5 bg-gold rounded-full mt-2.5 shrink-0" />
+                      <p className="text-secondary/60 text-lg leading-relaxed">
+                        <span className="text-secondary">{item.label}:</span>{" "}
+                        {item.text}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {project.highlights && (
+              <div className="mt-12">
+                <h2 className="text-secondary text-3xl font-serif mb-8">
+                  Key Features
+                </h2>
+                <ul className="flex flex-col gap-5">
+                  {project.highlights.map((item) => (
+                    <li key={item.label} className="flex items-start gap-3">
+                      <div className="w-1.5 h-1.5 bg-gold rounded-full mt-2.5 shrink-0" />
+                      <p className="text-secondary/60 text-lg leading-relaxed">
+                        <span className="text-secondary">{item.label}:</span>{" "}
+                        {item.text}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
 
           <div className="bg-secondary/5 border border-secondary/10 p-10 h-fit">
