@@ -100,7 +100,7 @@ export const PROJECTS: Project[] = [
     metaDescription:
       "Anaisha Girls Hostel in Gwalior is a turnkey residential project by A Square Studio, with well-ventilated rooms, study zones, security and dining spaces.",
     description:
-      "Anaisha Girls Hostel is a bespoke turnkey residential project designed and built by A Square Studios for college students and independent working women. Executed strictly to the client's brief, the project maximises natural light, cross-ventilation and privacy through ergonomic room layouts, integrated storage and dedicated study and work zones. Combined with controlled-access security, utility infrastructure, and inviting dining and common spaces, it provides a safe, functional and contemporary home away from home.",
+      "Anaisha Girls Hostel is a bespoke turnkey residential project designed and built by A Square Studios for Mrs. Shymala, for college students and independent working women. Executed strictly to the client's brief, the project maximises natural light, cross-ventilation and privacy through ergonomic room layouts, integrated storage and dedicated study and work zones. Combined with controlled-access security, utility infrastructure, and inviting dining and common spaces, it provides a safe, functional and contemporary home away from home.",
     highlights: [
       {
         label: "Rooms",
