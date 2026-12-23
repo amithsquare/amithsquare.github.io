@@ -4,6 +4,8 @@ import it_company_office_interior_design_noida from "../src/assets/it_company_of
 import akash_apartment_room from "./assets/akash_apartment_room.webp";
 import anaisha_hostel_room from "./assets/anaisha_girls_hostel_gwalior_room.webp";
 import anaisha_hostel_room1 from "./assets/anaisha_girls_hostel_gwalior_room1.webp";
+import anaisha_girls_hostel_image from "./assets/anaisha_girls_hostel_image.webp";
+import anaisha_girls_hostel_maingate from "./assets/anaisha_girls_hostel_maingate.webp";
 import { BlogPost, Project, Service, Testimonial } from "./types";
 
 import farmhouse from "./assets/farmhouse.webp";
@@ -124,7 +126,12 @@ export const PROJECTS: Project[] = [
     areaSize: "1,500 sq. ft.",
     year: "2021",
     materials: ["Lime Plaster", "Reclaimed Wood", "Terracotta", "Wrought Iron"],
-    gallery: [anaisha_hostel_room, anaisha_hostel_room1],
+    gallery: [
+      anaisha_hostel_room,
+      anaisha_hostel_room1,
+      anaisha_girls_hostel_maingate,
+      anaisha_girls_hostel_image,
+    ],
   },
 ];
 

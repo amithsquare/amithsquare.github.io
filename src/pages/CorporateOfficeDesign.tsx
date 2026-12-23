@@ -148,11 +148,7 @@ const FAQS = [
   },
   {
     q: "Do you provide turnkey office execution and site supervision?",
-    a: "Yes, A Square Studio provides turnkey office execution, including construction coordination, site supervision, and execution management, ensuring the project is completed according to the approved design and specifications.",
-  },
-  {
-    q: "Do you provide site supervision and execution coordination?",
-    a: "Yes, site supervision and execution coordination are part of our turnkey office service.",
+    a: "Yes. A Square Studio provides turnkey office execution, including construction coordination, site supervision and execution management, so the project is completed according to the approved design and specifications.",
   },
   {
     q: "Which locations does A Square Studio serve?",
@@ -163,25 +159,24 @@ const FAQS = [
     a: "Corporate office interior design and turnkey fit-out in Delhi NCR typically costs between ₹1,500 and ₹4,500 per sq ft (excluding GST). Basic functional setups start around ₹1,100-₹2,200 per sq ft, mid-range Grade-A corporate offices average ₹2,200-₹4,000 per sq ft, and luxury executive headquarters or Global Capability Centers (GCCs) range from ₹4,000 to ₹6,500+ per sq ft.",
   },
   {
-    q: "how long does a turnkey office interior project take ?",
+    q: "How long does a turnkey office interior project take?",
     a: "A turnkey corporate office interior project typically takes 6 to 16 weeks from initial design kick-off to final handover. Smaller offices (1,500-3,000 sq ft) usually take 4 to 6 weeks, mid-sized spaces (3,000-10,000 sq ft) take 6 to 10 weeks, and large corporate floorplates (10,000-25,000+ sq ft) require 10 to 16+ weeks.",
   },
   {
-    q: "what is the difference between design-only consultancy and turnkey office design & build?",
-    a: "In a design-only consultancy, an architect or interior designer creates the layouts, 3D renders, and technical drawings, leaving you to hire, manage, and coordinate separate contractors for civil, MEP, and furniture work. In a turnkey office design & build model, a single partner handles everything end-to-end—from space planning and material procurement to site execution, statutory approvals, and final handover under one consolidated contract.",
+    q: "What is the difference between design-only consultancy and turnkey office design & build?",
+    a: "In a design-only consultancy, an architect or interior designer creates the layouts, 3D renders, and technical drawings, leaving you to hire, manage, and coordinate separate contractors for civil, MEP, and furniture work. In a turnkey office design & build model, a single partner handles everything end-to-end-from space planning and material procurement to site execution, statutory approvals, and final handover under one consolidated contract.",
   },
+  { q: "How do interior designers charge for office projects?", a: "" },
 ];
 
 const CorporateOfficeDesign = () => {
   return (
     <div className="pt-16 md:pt-32 bg-background min-h-screen">
       <Helmet>
-        <title>
-          Corporate Office Architecture & Interiors | A Square Studio
-        </title>
+        <title>Corporate Office Interior Design Delhi | A Square Studio</title>
         <meta
           name="description"
-          content="A Square Studio provides corporate office architecture, interior design, space planning, 3D visualization and turnkey execution for workplaces across India."
+          content="Corporate office interior design and build in Delhi NCR. Space planning, 3D visualization and turnkey execution from A Square Studio, New Delhi."
         />
         <link
           rel="canonical"
@@ -231,7 +226,7 @@ const CorporateOfficeDesign = () => {
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-16 md:mb-32 mt-18">
         <SectionHeading
           subtitle="Corporate Office Projects"
-          title="Corporate Office Architecture & Interior Design"
+          title="Corporate Office Architecture & Interior Design in Delhi NCR"
           as="h1"
         />
         <p className="text-secondary/60 text-lg leading-relaxed max-w-3xl mb-8 md:mb-12">

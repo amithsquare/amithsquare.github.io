@@ -147,7 +147,7 @@ const FarmhouseArchitecture = () => {
         <title>Farmhouse Architect in Delhi NCR | A Square Studio</title>
         <meta
           name="description"
-          content="Farmhouse architect in Delhi NCR. A Square Studio designs farmhouses and builds them end to end, from plot planning and bye-laws to interiors and handover."
+          content="Farmhouse architect in Delhi NCR. A Square Studio designs farmhouses, from plot planning and bye-laws to interiors, with turnkey execution available.."
         />
         <link
           rel="canonical"
