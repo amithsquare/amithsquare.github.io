@@ -1,11 +1,13 @@
 import akash_apartment_residential_design_gurugram from "../src/assets/akash_apartment_residential_design_gurugram.webp";
 import anaisha_girls_hostel from "../src/assets/anaisha_girls_hostel.webp";
-import it_company_office_interior_design_noida from "../src/assets/it_company_office_interior_design_noida.webp";
 import akash_apartment_room from "./assets/akash_apartment_room.webp";
+
 import anaisha_hostel_room from "./assets/anaisha_girls_hostel_gwalior_room.webp";
 import anaisha_hostel_room1 from "./assets/anaisha_girls_hostel_gwalior_room1.webp";
 import anaisha_girls_hostel_image from "./assets/anaisha_girls_hostel_image.webp";
 import anaisha_girls_hostel_maingate from "./assets/anaisha_girls_hostel_maingate.webp";
+
+import it_company_office_interior_design_noida from "../src/assets/it_company_office_interior_design_noida.webp";
 import acoustic_office_focus_pods_quiet_zone from "./assets/IT_company_project_img/acoustic_office_focus_pods_quiet_zone.webp";
 import creative_office_breakout_zone_orange_lounge from "./assets/IT_company_project_img/creative_office_breakout_zone_orange_lounge.webp";
 import informal_meeting_high_top_table_office from "./assets/IT_company_project_img/informal_meeting_high_top_table_office.webp";
@@ -15,7 +17,7 @@ import modern_office_breakout_lounge_seating from "./assets/IT_company_project_i
 import modern_office_cafeteria_arched_wall_design from "./assets/IT_company_project_img/modern_office_cafeteria_arched_wall_design.webp";
 import office_collaboration_zone_curved_blue_sofa from "./assets/IT_company_project_img/office_collaboration_zone_curved_blue_sofa.webp";
 import open_office_workstations_breakout_seating from "./assets/IT_company_project_img/open_office_workstations_breakout_seating.webp";
-
+import open_office_breakout_area_island_seating from "./assets/IT_company_project_img/open_office_breakout_area_island_seating.webp"
 import { BlogPost, Project, Service, Testimonial } from "./types";
 
 import farmhouse from "./assets/farmhouse.webp";
@@ -151,15 +153,16 @@ export const PROJECTS: Project[] = [
       },
     ],
     gallery: [
+      modern_office_cafeteria_arched_wall_design,
       modern_corporate_office_workstations_floor,
-      acoustic_office_focus_pods_quiet_zone,
       creative_office_breakout_zone_orange_lounge,
       informal_meeting_high_top_table_office,
       minimalist_office_corridor_led_wall_panels,
       modern_office_breakout_lounge_seating,
-      modern_office_cafeteria_arched_wall_design,
       office_collaboration_zone_curved_blue_sofa,
       open_office_workstations_breakout_seating,
+      open_office_breakout_area_island_seating,
+      acoustic_office_focus_pods_quiet_zone,
     ],
   },
   {

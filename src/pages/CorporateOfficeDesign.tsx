@@ -378,6 +378,32 @@ const CorporateOfficeDesign = () => {
         </p>
       </section>
 
+      {/* Corporate Office Work */}
+      <section className="py-16 md:py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <SectionHeading
+          subtitle="Selected Work"
+          title="Our Corporate Office Work"
+          centered
+        />
+        <Link
+          to="/projects/it-company-noida/"
+          className="group block max-w-3xl mx-auto bg-secondary/5 border border-secondary/10 p-8 md:p-10 hover:border-gold/30 transition-all duration-300"
+        >
+          <span className="text-secondary text-xl font-serif group-hover:text-gold transition-colors">
+            IT Corporate Office, Noida
+          </span>
+          <p className="text-secondary/60 text-base leading-relaxed mt-4">
+            Approx. 70,000 sq. ft. office designed for around 1,200
+            workstations, with a daylight-led layout, collaboration zones, a
+            cafeteria and training rooms. Our scope: space planning, interior
+            concept and design documentation.
+          </p>
+          <span className="flex items-center gap-2 text-gold text-xs uppercase tracking-widest font-bold mt-6">
+            View Project <ArrowRight size={14} />
+          </span>
+        </Link>
+      </section>
+
       {/* Related Services */}
       <section className="py-16 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
         <SectionHeading
