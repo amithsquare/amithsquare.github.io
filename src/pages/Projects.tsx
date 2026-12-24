@@ -24,14 +24,14 @@ const Projects = () => {
         <title>Our Projects | A Square Studio Portfolio</title>
         <meta
           name="description"
-          content="Explore A Square Studio's portfolio of residential, commercial, and interior design projects across New Delhi, Gwalior & Indore."
+          content="Explore A Square Studio's portfolio of residential, commercial, and interior design projects in Delhi NCR and Gwalior."
         />
         <link rel="canonical" href="https://asquarestudios.com/projects/" />
       </Helmet>
       {/* Hero */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto mb-10 md:mb-20 mt-18">
         <SectionHeading
-        as="h1"
+          as="h1"
           subtitle="Our Portfolio"
           title="Architectural Masterpieces"
         />
@@ -73,7 +73,12 @@ const Projects = () => {
         >
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((project, index) => (
-              <ProjectCard key={project.id} project={project} index={index} headingLevel="h2"/>
+              <ProjectCard
+                key={project.id}
+                project={project}
+                index={index}
+                headingLevel="h2"
+              />
             ))}
           </AnimatePresence>
         </motion.div>

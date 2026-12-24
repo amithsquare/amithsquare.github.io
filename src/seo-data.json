@@ -1,11 +1,11 @@
 {
   "/": {
-    "title": "A Square Studio | Architects, Interior & Farmhouse Design",
-    "description": "A Square Studio provides architecture, interior design, farmhouse design and turnkey solutions across India, with a focus on New Delhi, Gwalior and Indore."
+    "title": "Architects & Interior Designers Delhi | A Square Studio",
+    "description": "A Square Studio is an architecture and interior design studio in New Delhi. Corporate offices, apartments and turnkey projects in Delhi NCR and Gwalior."
   },
   "/about": {
     "title": "About Us | A Square Studio",
-    "description": "Meet A Square Studio - an architectural and interior design firm serving New Delhi, Gwalior & Indore, creating sustainable, functional and beautiful spaces."
+    "description": "Meet A Square Studio, an architecture and interior design studio in New Delhi, with completed projects in Gurugram, Noida and Gwalior."
   },
   "/services": {
     "title": "Architectural & Interior Design Services | A Square Studio",
@@ -13,7 +13,7 @@
   },
   "/projects": {
     "title": "Our Projects | A Square Studio Portfolio",
-    "description": "Explore A Square Studio's portfolio of residential, commercial, and interior design projects across New Delhi, Gwalior & Indore."
+    "description": "Explore A Square Studio's portfolio of residential, commercial, and interior design projects in Delhi NCR and Gwalior."
   },
   "/projects/akash-apartment": {
     "title": "Akash Apartment | Residential Project | A Square Studio",
@@ -35,10 +35,14 @@
     "title": "Blog | Architecture & Design Insights | A Square Studio",
     "description": "Insights on modern architecture, interior design trends, and studio news from A Square Studio."
   },
+  "/blog/turnkey-farmhouse-contract-checklist": {
+  "title": "Turnkey Farmhouse Contract Checklist | A Square Studio",
+  "description": "What a turnkey farmhouse contract should include: scope of work, payment milestones, timelines, approvals, utilities and warranty."
+},
 
   "/contact": {
     "title": "Contact Us | A Square Studio",
-    "description": "Get in touch with A Square Studio for architectural and interior design consultations across India, with priority focus in New Delhi, Gwalior & Indore."
+    "description": "Get in touch with A Square Studio in New Delhi for architecture and interior design consultations. We take enquiries from across India."
   },
   "/privacy-policy": {
     "title": "Privacy Policy | A Square Studio",

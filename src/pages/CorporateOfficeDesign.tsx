@@ -166,7 +166,10 @@ const FAQS = [
     q: "What is the difference between design-only consultancy and turnkey office design & build?",
     a: "In a design-only consultancy, an architect or interior designer creates the layouts, 3D renders, and technical drawings, leaving you to hire, manage, and coordinate separate contractors for civil, MEP, and furniture work. In a turnkey office design & build model, a single partner handles everything end-to-end-from space planning and material procurement to site execution, statutory approvals, and final handover under one consolidated contract.",
   },
-  { q: "How do interior designers charge for office projects?", a: "" },
+  {
+    q: "How do interior designers charge for office projects?",
+    a: "Office interior projects are commonly priced per sq ft, as a percentage of the project cost, or as a fixed design fee. In a turnkey design-and-build project, design and execution are usually covered by a single contract. A Square Studio states the pricing basis clearly in the quotation for your project.",
+  },
 ];
 
 const CorporateOfficeDesign = () => {

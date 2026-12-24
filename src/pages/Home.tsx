@@ -13,10 +13,10 @@ const Home = () => {
   return (
     <div className="bg-background homepage w-full min-w-0">
       <Helmet>
-        <title>A Square Studio | Architects, Interior & Farmhouse Design</title>
+        <title>Architects & Interior Designers Delhi | A Square Studio</title>
         <meta
           name="description"
-          content="A Square Studio provides architecture, interior design, farmhouse design and turnkey solutions across India, with a focus on New Delhi, Gwalior and Indore."
+          content="A Square Studio is an architecture and interior design studio in New Delhi. Corporate offices, apartments and turnkey projects in Delhi NCR and Gwalior."
         />
         <link rel="canonical" href="https://asquarestudios.com/" />
       </Helmet>
@@ -40,7 +40,7 @@ const Home = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-gold text-xs md:text-sm uppercase tracking-[0.5em] font-sans block mb-6 mt-24 md:mt-18"
           >
-            A Square Studio | New Delhi | Gwalior | Indore
+            A Square Studio | New Delhi
           </motion.span>
 
           <motion.h1
@@ -59,9 +59,9 @@ const Home = () => {
             transition={{ duration: 1, delay: 0.6 }}
             className="text-secondary/70 text-base md:text-lg max-w-2xl mx-auto mb-12 leading-relaxed"
           >
-            A Square Studio delivers architectural, interior and turnkey design
-            solutions for residential, commercial and farmhouse projects across
-            India.
+            A Square Studio is an architecture and interior design studio in New
+            Delhi, delivering residential, corporate and turnkey projects across
+            Delhi NCR and Gwalior.
           </motion.p>
 
           <motion.div
@@ -145,9 +145,8 @@ const Home = () => {
               spaces that are both beautiful and practical.
             </p>
             <p className="text-secondary/60 text-lg leading-relaxed mb-12">
-              Based in the heart of Madhya Pradesh, Gwalior Smartcity. We draw
-              inspiration from the city's rich heritage while embracing global
-              design trends to create unique solutions for our clients.
+              Based in New Delhi, we work on residential, commercial and
+              institutional projects across Delhi NCR and Gwalior.
             </p>
             <Link
               to="/about"
@@ -252,53 +251,55 @@ const Home = () => {
       </section>
 
       {/* Blog Preview */}
-      <section className="py-16 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 md:mb-20 gap-4 md:gap-8">
-          <SectionHeading subtitle="Journal" title="Latest from Blog" />
-          <Link
-            to="/blog"
-            className="text-secondary/60 hover:text-gold text-xs uppercase tracking-widest font-bold mb-4 flex items-center gap-2 transition-colors"
-          >
-            Read All Articles <ArrowRight size={14} />
-          </Link>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
-          {BLOG_POSTS.map((post, index) => (
-            <motion.div
-              key={post.id}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: index * 0.1 }}
-              className="group"
+      {BLOG_POSTS.length > 0 && (
+        <section className="py-16 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 md:mb-20 gap-4 md:gap-8">
+            <SectionHeading subtitle="Journal" title="Latest from Blog" />
+            <Link
+              to="/blog"
+              className="text-secondary/60 hover:text-gold text-xs uppercase tracking-widest font-bold mb-4 flex items-center gap-2 transition-colors"
             >
-              <div className="aspect-video overflow-hidden mb-8 relative">
-                <img
-                  src={post.image}
-                  alt={post.title}
-                  referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 border border-secondary/10 group-hover:border-gold/30 transition-colors duration-500 pointer-events-none" />
-              </div>
-              <span className="text-gold text-[10px] uppercase tracking-widest block mb-4">
-                {post.date}
-              </span>
-              <h3 className="text-secondary text-xl font-serif mb-4 group-hover:text-gold transition-colors duration-300">
-                {post.title}
-              </h3>
-              <Link
-                to="https://www.linkedin.com/pulse/architecture-design-north-india-2026-tradition-meets-intelligent-rl0pc"
-                className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
+              Read All Articles <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+            {BLOG_POSTS.map((post, index) => (
+              <motion.div
+                key={post.id}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: index * 0.1 }}
+                className="group"
               >
-                Read More <ArrowRight size={12} />
-              </Link>
-            </motion.div>
-          ))}
-        </div>
-      </section>
+                <div className="aspect-video overflow-hidden mb-8 relative">
+                  <img
+                    src={post.image}
+                    alt={post.title}
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 border border-secondary/10 group-hover:border-gold/30 transition-colors duration-500 pointer-events-none" />
+                </div>
+                <span className="text-gold text-[10px] uppercase tracking-widest block mb-4">
+                  {post.date}
+                </span>
+                <h3 className="text-secondary text-xl font-serif mb-4 group-hover:text-gold transition-colors duration-300">
+                  {post.title}
+                </h3>
+                <Link
+                  to={`/blog/${post.slug}/`}
+                  className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
+                >
+                  Read More <ArrowRight size={12} />
+                </Link>
+              </motion.div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* CTA Section */}
       <section className="py-16 md:py-32 px-6 md:px-12">

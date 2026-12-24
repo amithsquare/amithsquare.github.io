@@ -54,7 +54,7 @@ const About = () => {
         <title>About Us | A Square Studio</title>
         <meta
           name="description"
-          content="Meet A Square Studio - an architectural and interior design firm serving New Delhi, Gwalior & Indore, creating sustainable, functional and beautiful spaces."
+          content="Meet A Square Studio, an architecture and interior design studio in New Delhi, with completed projects in Gurugram, Noida and Gwalior."
         />
         <link rel="canonical" href="https://asquarestudios.com/about/" />
       </Helmet>

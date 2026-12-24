@@ -134,7 +134,7 @@ const Contact = () => {
         <title>Contact Us | A Square Studio</title>
         <meta
           name="description"
-          content="Get in touch with A Square Studio for architectural and interior design consultations across India, with priority focus in New Delhi, Gwalior & Indore."
+          content="Get in touch with A Square Studio in New Delhi for architecture and interior design consultations. We take enquiries from across India."
         />
         <link rel="canonical" href="https://asquarestudios.com/contact/" />
       </Helmet>
