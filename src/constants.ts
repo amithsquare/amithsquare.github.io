@@ -6,6 +6,16 @@ import anaisha_hostel_room from "./assets/anaisha_girls_hostel_gwalior_room.webp
 import anaisha_hostel_room1 from "./assets/anaisha_girls_hostel_gwalior_room1.webp";
 import anaisha_girls_hostel_image from "./assets/anaisha_girls_hostel_image.webp";
 import anaisha_girls_hostel_maingate from "./assets/anaisha_girls_hostel_maingate.webp";
+import acoustic_office_focus_pods_quiet_zone from "./assets/IT_company_project_img/acoustic_office_focus_pods_quiet_zone.webp";
+import creative_office_breakout_zone_orange_lounge from "./assets/IT_company_project_img/creative_office_breakout_zone_orange_lounge.webp";
+import informal_meeting_high_top_table_office from "./assets/IT_company_project_img/informal_meeting_high_top_table_office.webp";
+import minimalist_office_corridor_led_wall_panels from "./assets/IT_company_project_img/minimalist_office_corridor_led_wall_panels.webp";
+import modern_corporate_office_workstations_floor from "./assets/IT_company_project_img/modern_corporate_office_workstations_floor.webp";
+import modern_office_breakout_lounge_seating from "./assets/IT_company_project_img/modern_office_breakout_lounge_seating.webp";
+import modern_office_cafeteria_arched_wall_design from "./assets/IT_company_project_img/modern_office_cafeteria_arched_wall_design.webp";
+import office_collaboration_zone_curved_blue_sofa from "./assets/IT_company_project_img/office_collaboration_zone_curved_blue_sofa.webp";
+import open_office_workstations_breakout_seating from "./assets/IT_company_project_img/open_office_workstations_breakout_seating.webp";
+
 import { BlogPost, Project, Service, Testimonial } from "./types";
 
 import farmhouse from "./assets/farmhouse.webp";
@@ -60,18 +70,96 @@ export const PROJECTS: Project[] = [
   {
     id: "2",
     slug: "it-company-noida",
-    name: "IT Company",
+    name: "IT Corporate Office, Noida",
     location: "Noida, Delhi NCR",
     type: "Commercial",
     image: it_company_office_interior_design_noida,
+    metaTitle: "IT Corporate Office Interior Design Noida | A Square Studio",
+    metaDescription:
+      "Corporate office interior design for an IT company in Noida: approx. 70,000 sq ft for 1,200 workstations, daylight-led and designed to support LEED goals.",
     description:
-      "A state-of-the-art office space designed for a tech giant. The project emphasizes ergonomic design and collaborative work environments.",
-    areaSize: "12,000 sq. ft.",
+      "A corporate office design for an IT company in Noida, on an approximate floor plate of 70,000 sq. ft. designed for around 1,200 workstations. The brief was a contemporary, efficient and collaborative workplace that could support the company's growing workforce, with reception, open workstations, private cabins, meeting rooms, a boardroom, collaboration and breakout zones, a cafeteria, training rooms and support facilities. The main challenge was fitting a high seating density while keeping the office comfortable, well connected and full of natural daylight. The design also aimed to align with LEED green building objectives through sustainable materials and energy-conscious planning.",
+    areaSize: "Approx. 70,000 sq. ft.",
     year: "2025",
-    materials: ["Exposed Concrete", "Steel", "Acoustic Panels", "LED Lighting"],
+    materials: ["Sustainable, low-emission and resource-efficient materials"],
+    layoutPlanning: [
+      {
+        label: "Reception & Waiting",
+        text: "A welcoming entrance reflecting the company's corporate identity, with a comfortable visitor waiting area.",
+      },
+      {
+        label: "Workstations",
+        text: "Approximately 1,200 workstations planned for efficient space use, circulation and access to natural daylight.",
+      },
+      {
+        label: "Cabins",
+        text: "Private cabins for senior management and leadership, ensuring privacy and functional access.",
+      },
+      {
+        label: "Meeting Rooms",
+        text: "Multiple meeting spaces for team discussions, internal reviews and client interactions.",
+      },
+      {
+        label: "Boardroom",
+        text: "A dedicated formal space for leadership discussions, presentations and decisions.",
+      },
+      {
+        label: "Collaboration Areas",
+        text: "Informal spaces encouraging spontaneous discussion, brainstorming and team interaction.",
+      },
+      {
+        label: "Breakout Zones",
+        text: "Relaxed seating areas for informal interaction and short breaks.",
+      },
+      {
+        label: "Cafeteria",
+        text: "A dedicated dining space for employees that encourages social interaction.",
+      },
+      {
+        label: "Training Rooms",
+        text: "Flexible learning and development spaces for training sessions and presentations.",
+      },
+      {
+        label: "Quiet / Focus Areas",
+        text: "Dedicated spaces for focused work and activities needing minimal distraction.",
+      },
+      {
+        label: "IT / Server Room",
+        text: "A designated technical area for IT infrastructure and server requirements.",
+      },
+    ],
+    highlights: [
+      {
+        label: "Maximising natural daylight",
+        text: "The workstation layout and zoning were planned to use perimeter daylight effectively while keeping the workspace visually comfortable.",
+      },
+      {
+        label: "Sustainable material selection",
+        text: "Preference was given to sustainable, low-emission and resource-efficient materials wherever feasible, supporting the project's LEED objectives.",
+      },
+      {
+        label: "High-density space planning",
+        text: "Fitting about 1,200 workstations in a 70,000 sq. ft. floor plate required careful planning of workstation modules, circulation, support spaces and departmental adjacencies.",
+      },
+      {
+        label: "Collaborative environment",
+        text: "Formal meeting rooms, informal collaboration zones, breakout areas and shared amenities balance individual focus with interaction.",
+      },
+      {
+        label: "Scope of work",
+        text: "Design only: space planning and zoning, workstation layout, reception and common areas, cabins, meeting rooms and boardroom, cafeteria, training and collaboration areas, concept and material selection, design development and documentation. Civil works, electrical, HVAC, furniture procurement and site execution were not part of our scope.",
+      },
+    ],
     gallery: [
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200",
-      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=1200",
+      modern_corporate_office_workstations_floor,
+      acoustic_office_focus_pods_quiet_zone,
+      creative_office_breakout_zone_orange_lounge,
+      informal_meeting_high_top_table_office,
+      minimalist_office_corridor_led_wall_panels,
+      modern_office_breakout_lounge_seating,
+      modern_office_cafeteria_arched_wall_design,
+      office_collaboration_zone_curved_blue_sofa,
+      open_office_workstations_breakout_seating,
     ],
   },
   {

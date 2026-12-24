@@ -46,7 +46,8 @@ const ProjectDetail = () => {
     <div className="pt-52 bg-background min-h-screen">
       <Helmet>
         <title>
-          {project.name} | {project.type} Project | A Square Studio
+          {project.metaTitle ??
+            `${project.name} | ${project.type} Project | A Square Studio`}
         </title>
         <meta
           name="description"
@@ -131,7 +132,7 @@ const ProjectDetail = () => {
             alt={project.name}
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
-            loading="lazy"
+            
           />
           <div className="absolute inset-0 border border-white/10 pointer-events-none" />
         </motion.div>
@@ -147,6 +148,19 @@ const ProjectDetail = () => {
             <p className="text-secondary/60 text-lg leading-relaxed mb-8">
               {project.description}
             </p>
+
+            {project.type === "Commercial" && (
+              <p className="text-secondary/60 text-lg leading-relaxed mb-8">
+                Planning an office?{" "}
+                <Link
+                  to="/corporate-office-design/"
+                  className="text-gold hover:underline"
+                >
+                  See our corporate office interior design service
+                </Link>
+                .
+              </p>
+            )}
 
             {project.layoutPlanning && (
               <div className="mt-12">

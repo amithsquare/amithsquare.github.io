@@ -7,6 +7,7 @@ export interface Project {
   image: string;
   description: string;
   metaDescription?: string;
+  metaTitle?: string;
   layoutPlanning?: { label: string; text: string }[];
   highlights?: { label: string; text: string }[];
   areaSize: string;
