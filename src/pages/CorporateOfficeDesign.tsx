@@ -446,7 +446,7 @@ const CorporateOfficeDesign = () => {
             </span>
           </Link>
           <Link
-            to="/services#3d-visualization"
+            to="/3d-visualization/"
             className="group bg-secondary/5 border border-secondary/10 p-8 hover:border-gold/30 transition-all duration-300 flex flex-col gap-4"
           >
             <span className="text-secondary text-lg font-serif group-hover:text-gold transition-colors">
