@@ -16,8 +16,8 @@
     "description": "Explore A Square Studio's portfolio of residential, commercial, and interior design projects in Delhi NCR and Gwalior."
   },
   "/projects/akash-apartment": {
-    "title": "Akash Apartment | Residential Project | A Square Studio",
-    "description": "Akash Apartment is an urban residential project by A Square Studio, planned for efficient layouts, practical circulation and natural ventilation."
+    "title": "Apartment Building Design in Gurugram | A Square Studio",
+    "description": "Apartment building design in Gurugram: five residential floors with about 14 compact 1 BHK and 1 RK units per floor, stilt parking and a terrace lounge."
   },
   "/projects/it-company-noida": {
     "title": "IT Company | Commercial Project | A Square Studio",
@@ -36,9 +36,9 @@
     "description": "Insights on modern architecture, interior design trends, and studio news from A Square Studio."
   },
   "/blog/turnkey-farmhouse-contract-checklist": {
-  "title": "Turnkey Farmhouse Contract Checklist | A Square Studio",
-  "description": "What a turnkey farmhouse contract should include: scope of work, payment milestones, timelines, approvals, utilities and warranty."
-},
+    "title": "Turnkey Farmhouse Contract Checklist | A Square Studio",
+    "description": "What a turnkey farmhouse contract should include: scope of work, payment milestones, timelines, approvals, utilities and warranty."
+  },
 
   "/contact": {
     "title": "Contact Us | A Square Studio",

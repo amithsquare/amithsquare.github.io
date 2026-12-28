@@ -16,8 +16,8 @@ import modern_corporate_office_workstations_floor from "./assets/IT_company_proj
 import modern_office_breakout_lounge_seating from "./assets/IT_company_project_img/modern_office_breakout_lounge_seating.webp";
 import modern_office_cafeteria_arched_wall_design from "./assets/IT_company_project_img/modern_office_cafeteria_arched_wall_design.webp";
 import office_collaboration_zone_curved_blue_sofa from "./assets/IT_company_project_img/office_collaboration_zone_curved_blue_sofa.webp";
+import open_office_breakout_area_island_seating from "./assets/IT_company_project_img/open_office_breakout_area_island_seating.webp";
 import open_office_workstations_breakout_seating from "./assets/IT_company_project_img/open_office_workstations_breakout_seating.webp";
-import open_office_breakout_area_island_seating from "./assets/IT_company_project_img/open_office_breakout_area_island_seating.webp"
 import { BlogPost, Project, Service, Testimonial } from "./types";
 
 import farmhouse from "./assets/farmhouse.webp";
@@ -25,18 +25,26 @@ export const PROJECTS: Project[] = [
   {
     id: "1",
     slug: "akash-apartment",
-    name: "Akash Apartment",
+    name: "Akash Apartment, Gurugram",
     location: "DLF Phase 3, Gurugram",
     type: "Residential",
     image: akash_apartment_residential_design_gurugram,
+    metaTitle: "Apartment Building Design in Gurugram | A Square Studio",
     metaDescription:
-      "Akash Apartment is an urban residential project by A Square Studio, planned for efficient layouts, practical circulation and natural ventilation.",
+      "Apartment building design in Gurugram: five residential floors with about 14 compact 1 BHK and 1 RK units per floor, stilt parking and a terrace lounge.",
     description:
-      "Akash Apartment is envisioned as an urban residential development designed to maximise space utilisation, functionality and everyday comfort. The architectural planning focuses on efficient floor layouts, practical circulation, natural ventilation and optimum utilisation of available built-up space. The project reflects A Square Studio's approach towards practical urban residential design, where spatial efficiency, functional planning and architectural aesthetics come together to create comfortable living environments.",
+      "Akash Apartment is a residential building in DLF Phase 3, Gurugram, designed by A Square Studio and completed in 2023 to provide comfortable, functional and affordable living for working professionals and students. The building has five residential floors of approximately 7,500 sq. ft. each, with about 14 compact 1 BHK and 1 RK units per floor, planned to make the most of the available space, natural light and cross-ventilation. Stilt-level parking sits below the residential floors, and common areas for recreation and relaxation give residents places to meet. The terrace is a lounge-style recreational zone with dedicated seating areas.",
+    areaSize: "Approx. 7,500 sq. ft. per floor",
+    year: "2023",
+    materials: ["Italian Marble", "Teak Wood", "Brass Accents", "Glass"],
     layoutPlanning: [
       {
-        label: "Entrance & Access",
-        text: "Clearly defined building entrance with convenient access to residential units.",
+        label: "Residential Units",
+        text: "1 BHK and 1 RK units for working professionals and students, planned for space efficiency, natural light and cross-ventilation.",
+      },
+      {
+        label: "Floors",
+        text: "Five residential floors with approximately 14 units on each.",
       },
       {
         label: "Living Area",
@@ -47,14 +55,6 @@ export const PROJECTS: Project[] = [
         text: "Private and efficiently planned bedroom spaces with provisions for wardrobes and storage.",
       },
       {
-        label: "Kitchen",
-        text: "Compact, functional kitchen layout with practical working zones.",
-      },
-      {
-        label: "Bathrooms",
-        text: "Strategically positioned to ensure accessibility and plumbing efficiency.",
-      },
-      {
         label: "Balconies & Openings",
         text: "Designed to encourage daylight and natural ventilation.",
       },
@@ -62,10 +62,25 @@ export const PROJECTS: Project[] = [
         label: "Vertical Circulation",
         text: "Staircase and lift access connecting residential floors.",
       },
+      {
+        label: "Parking",
+        text: "Stilt-level parking beneath the residential floors.",
+      },
+      {
+        label: "Common Areas",
+        text: "Recreation and activity spaces where residents can socialise and unwind.",
+      },
+      {
+        label: "Terrace Lounge",
+        text: "A lounge-style recreational zone with dedicated seating and relaxation areas.",
+      },
     ],
-    areaSize: "4,500 sq. ft.",
-    year: "2022",
-    materials: ["Italian Marble", "Teak Wood", "Brass Accents", "Glass"],
+    highlights: [
+      {
+        label: "Design intent",
+        text: "A practical, well-ventilated and community-oriented residential environment that balances compact private living spaces with comfortable shared amenities.",
+      },
+    ],
     gallery: [akash_apartment_room],
   },
 
