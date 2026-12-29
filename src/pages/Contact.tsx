@@ -76,6 +76,38 @@ const Contact = () => {
     e.preventDefault();
     setStatus("sending");
 
+    // Record the lead in n8n -> Google Sheet FIRST, independently of
+    // EmailJS, so the enquiry is captured even if EmailJS is down.
+    // Form-encoded = CORS "simple request" (no OPTIONS preflight,
+    // which n8n/ngrok free may not answer); n8n parses the fields
+    // into the webhook body. ngrok's browser warning applies to
+    // GET only, so no skip header is needed on this POST.
+    let webhookOk = false;
+    try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 8000);
+      const response = await fetch(LEAD_WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          project_type: formData.projectType,
+          project_location: formData.location,
+          message: formData.message,
+          source: "Website",
+        }),
+        keepalive: true,
+        signal: controller.signal,
+      });
+      webhookOk = response.ok;
+      clearTimeout(timeout);
+    } catch (err) {
+      console.error("Lead webhook failed:", err);
+    }
+
+    let emailOk = false;
     try {
       await emailjs.send(
         EMAILJS_SERVICE_ID,
@@ -93,29 +125,13 @@ const Contact = () => {
         },
         { publicKey: EMAILJS_PUBLIC_KEY },
       );
+      emailOk = true;
+    } catch (err) {
+      console.error("EmailJS send failed:", err);
+    }
 
-      // Also record the lead in n8n -> Google Sheet. Fire-and-forget:
-      // EmailJS above remains the visitor-facing path, so a webhook
-      // failure (PC/ngrok offline) must never affect the visitor.
-      // Form-encoded = CORS "simple request" (no OPTIONS preflight,
-      // which n8n/ngrok free may not answer); n8n parses the fields
-      // into the webhook body. ngrok's browser warning applies to
-      // GET only, so no skip header is needed on this POST.
-      fetch(LEAD_WEBHOOK_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams({
-          name: formData.name,
-          email: formData.email,
-          phone: formData.phone,
-          project_type: formData.projectType,
-          project_location: formData.location,
-          message: formData.message,
-          source: "Website",
-        }),
-        keepalive: true,
-      }).catch(() => {});
-
+    // Success if either path captured the enquiry; error only if both fail.
+    if (webhookOk || emailOk) {
       const gtag = (
         window as Window & {
           gtag?: (...args: unknown[]) => void;
@@ -138,8 +154,7 @@ const Contact = () => {
         location: "",
         message: "",
       });
-    } catch (err) {
-      console.error("EmailJS send failed:", err);
+    } else {
       setStatus("error");
     }
   };
