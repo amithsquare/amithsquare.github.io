@@ -25,6 +25,8 @@ import {
 const EMAILJS_SERVICE_ID = "service_2a5iwdm";
 const EMAILJS_TEMPLATE_ID = "template_dqjferh";
 const EMAILJS_PUBLIC_KEY = "8fd8pi01yZWaaz_s1";
+const LEAD_WEBHOOK_URL =
+  "https://lent-morally-unfrosted.ngrok-free.dev/webhook/a-square-new-lead";
 
 const PROJECT_TYPES = [
   "Architecture",
@@ -91,6 +93,28 @@ const Contact = () => {
         },
         { publicKey: EMAILJS_PUBLIC_KEY },
       );
+
+      // Also record the lead in n8n -> Google Sheet. Fire-and-forget:
+      // EmailJS above remains the visitor-facing path, so a webhook
+      // failure (PC/ngrok offline) must never affect the visitor.
+      // Form-encoded = CORS "simple request" (no OPTIONS preflight,
+      // which n8n/ngrok free may not answer); n8n parses the fields
+      // into the webhook body. ngrok's browser warning applies to
+      // GET only, so no skip header is needed on this POST.
+      fetch(LEAD_WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          project_type: formData.projectType,
+          project_location: formData.location,
+          message: formData.message,
+          source: "Website",
+        }),
+        keepalive: true,
+      }).catch(() => {});
 
       const gtag = (
         window as Window & {
