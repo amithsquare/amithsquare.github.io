@@ -28,7 +28,7 @@ const Home = () => {
             alt="Modern Architecture"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover opacity-40 scale-105 animate-slow-zoom"
-            loading="lazy"
+            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/40 to-primary" />
         </div>
@@ -38,7 +38,7 @@ const Home = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-gold text-xs md:text-sm uppercase tracking-[0.5em] font-sans block mb-6 mt-24 md:mt-18"
+            className="text-gold text-xs md:text-sm uppercase tracking-[0.25em] sm:tracking-[0.4em] md:tracking-[0.5em] font-sans block mb-6 mt-24 md:mt-18"
           >
             A Square Studio | New Delhi
           </motion.span>
@@ -57,7 +57,7 @@ const Home = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.6 }}
-            className="text-secondary/70 text-base md:text-lg max-w-2xl mx-auto mb-12 leading-relaxed"
+            className="text-secondary/80 text-base md:text-lg max-w-2xl mx-auto mb-12 leading-relaxed text-balance"
           >
             A Square Studio is an architecture and interior design studio in New
             Delhi, delivering residential, corporate and turnkey projects across
@@ -94,7 +94,7 @@ const Home = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.5 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4"
+          className="hidden sm:flex absolute bottom-6 left-1/2 -translate-x-1/2 flex-col items-center gap-4 pointer-events-none"
         >
           <div className="w-[1px] h-12 bg-gradient-to-b from-gold to-transparent" />
         </motion.div>
@@ -106,7 +106,7 @@ const Home = () => {
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: "some" }}
             transition={{ duration: 1 }}
             className="relative"
           >
@@ -131,7 +131,7 @@ const Home = () => {
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: "some" }}
             transition={{ duration: 1 }}
           >
             <SectionHeading
@@ -228,7 +228,7 @@ const Home = () => {
                 key={testimonial.id}
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: "some" }}
                 transition={{ duration: 0.8, delay: index * 0.2 }}
                 className="bg-secondary/5 border border-secondary/10 p-10 relative"
               >
@@ -263,13 +263,19 @@ const Home = () => {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+          <div
+            className={`grid gap-8 md:gap-12 ${
+              BLOG_POSTS.length === 1
+                ? "grid-cols-1 max-w-xl"
+                : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+            }`}
+          >
             {BLOG_POSTS.map((post, index) => (
               <motion.div
                 key={post.id}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: "some" }}
                 transition={{ duration: 0.8, delay: index * 0.1 }}
                 className="group"
               >
@@ -291,7 +297,7 @@ const Home = () => {
                 </h3>
                 <Link
                   to={`/blog/${post.slug}/`}
-                  className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
+                  className="flex items-center gap-2 text-secondary/70 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
                 >
                   Read More <ArrowRight size={12} />
                 </Link>

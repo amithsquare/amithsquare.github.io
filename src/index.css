@@ -76,6 +76,8 @@
   aspect-ratio: 180 / 138;
   object-fit: contain;
   display: block;
+  filter: brightness(0) invert(0.96);
+  transition: filter 0.3s ease;
 }
 .imgLogo1 {
   width: clamp(80px, 22vw, 250px);
@@ -83,6 +85,12 @@
   aspect-ratio: 250 / 192;
   object-fit: contain;
   display: block;
+  filter: brightness(0) invert(0.96);
+  transition: filter 0.3s ease;
+}
+.light .imgLogo,
+.light .imgLogo1 {
+  filter: none;
 }
 
 @media screen and (max-width: 500px) {

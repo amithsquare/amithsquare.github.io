@@ -254,7 +254,7 @@ export const SERVICES: Service[] = [
       "Concept Design",
       "Schematic Design",
       "Design Development",
-      "Construcation Documentation",
+      "Construction Documentation",
     ],
   },
   {
@@ -268,7 +268,7 @@ export const SERVICES: Service[] = [
     features: [
       "Corporate Interior",
       "Commercial Interior",
-      "Residential interior",
+      "Residential Interior",
       "Health Care Interior",
     ],
   },
@@ -337,7 +337,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: "3",
     name: "Dharmendra Gujjar",
-    role: "Akash apartment Real Estate Developer",
+    role: "Akash Apartment Real Estate Developer",
     content:
       "Working with them on our luxurious apartment Gurugram Phase 3 project was a breeze. They understand the premium market perfectly.",
   },
@@ -481,6 +481,6 @@ export const FAQS = [
   {
     question: "Do you provide turnkey services?",
     answer:
-      "Yes, we offer end-to-end turnkey solutions where we manage everything from design to procurement and construction and Hand over the Master Key",
+      "Yes, we offer end-to-end turnkey solutions where we manage everything from design to procurement and construction and hand over the master key.",
   },
 ];

@@ -44,7 +44,7 @@ const About = () => {
   const fadeIn = {
     initial: { opacity: 0, y: 30 },
     whileInView: { opacity: 1, y: 0 },
-    viewport: { once: true },
+    viewport: { once: true, amount: "some" as const },
     transition: { duration: 0.8 },
   };
 
@@ -95,7 +95,7 @@ const About = () => {
                 src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200"
                 alt="Studio Office"
                 className="w-full h-full object-cover rounded-full transition-all duration-1000 grayscale-0 md:grayscale md:group-hover:grayscale-0"
-                loading="lazy"
+                fetchPriority="high"
               />
             </div>
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] border border-gold/10 rounded-full animate-spin-slow pointer-events-none" />

@@ -42,7 +42,7 @@ const Services = () => {
               id={slugify(service.title)}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: "some" }}
               transition={{ duration: 1 }}
               className={`grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-20 items-center scroll-mt-32
               ${index % 2 !== 0 ? "lg:flex-row-reverse" : ""}`}
