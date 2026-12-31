@@ -19,7 +19,7 @@ const SectionHeading: React.FC<SectionHeadingProps> = ({
     <motion.div
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
+      viewport={{ once: true, amount: "some" }}
       transition={{ duration: 0.8 }}
       className={`mb-8 md:mb-16 ${centered ? "text-center mx-auto" : ""}`}
     >

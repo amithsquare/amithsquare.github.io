@@ -9,10 +9,7 @@ const Projects = () => {
   const [filter, setFilter] = useState("All");
   const categories = [
     "All",
-    "Residential",
-    "Commercial",
-    "Interior",
-    "Renovation",
+    ...Array.from(new Set(PROJECTS.map((p) => p.type))),
   ];
 
   const filteredProjects =
@@ -50,7 +47,7 @@ const Projects = () => {
               className={`text-xs uppercase tracking-widest font-bold transition-all duration-300 relative py-2 ${
                 filter === cat
                   ? "text-gold"
-                  : "text-secondary/40 hover:text-secondary"
+                  : "text-secondary/70 hover:text-secondary"
               }`}
             >
               {cat}
@@ -85,7 +82,7 @@ const Projects = () => {
 
         {filteredProjects.length === 0 && (
           <div className="text-center py-20">
-            <p className="text-secondary/40 text-lg font-serif italic">
+            <p className="text-secondary/70 text-lg font-serif italic">
               No projects found in this category.
             </p>
           </div>

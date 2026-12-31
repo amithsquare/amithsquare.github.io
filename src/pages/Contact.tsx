@@ -292,7 +292,7 @@ const Contact = () => {
                     />
                   </div>
                   <div className="flex flex-col">
-                    <span className="text-secondary/40 text-[10px] uppercase tracking-widest mb-1">
+                    <span className="text-secondary/70 text-[10px] uppercase tracking-widest mb-1">
                       Visit Our Studio
                     </span>
                     <address className="text-secondary text-lg font-serif not-italic">
@@ -313,7 +313,7 @@ const Contact = () => {
                     />
                   </div>
                   <div className="flex flex-col">
-                    <span className="text-secondary/40 text-[10px] uppercase tracking-widest mb-1">
+                    <span className="text-secondary/70 text-[10px] uppercase tracking-widest mb-1">
                       Call Us
                     </span>
                     <a
@@ -346,7 +346,7 @@ const Contact = () => {
                     />
                   </div>
                   <div className="flex flex-col">
-                    <span className="text-secondary/40 text-[10px] uppercase tracking-widest mb-1">
+                    <span className="text-secondary/70 text-[10px] uppercase tracking-widest mb-1">
                       Email Us
                     </span>
                     <a
@@ -399,38 +399,50 @@ const Contact = () => {
                 className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8"
               >
                 <div className="flex flex-col gap-2">
-                  <label className="text-secondary/40 text-[10px] uppercase tracking-widest font-bold">
+                  <label
+                    htmlFor="contact-name"
+                    className="text-secondary/70 text-[10px] uppercase tracking-widest font-bold"
+                  >
                     Full Name
                   </label>
                   <input
+                    id="contact-name"
                     type="text"
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
                     required
                     className="bg-transparent border-b border-secondary/20 py-4 text-secondary focus:border-gold outline-none transition-colors"
-                    placeholder="Hiren patel"
+                    placeholder="Your full name"
                   />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <label className="text-secondary/40 text-[10px] uppercase tracking-widest font-bold">
+                  <label
+                    htmlFor="contact-email"
+                    className="text-secondary/70 text-[10px] uppercase tracking-widest font-bold"
+                  >
                     Email Address
                   </label>
                   <input
+                    id="contact-email"
                     type="email"
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
                     required
                     className="bg-transparent border-b border-secondary/20 py-4 text-secondary focus:border-gold outline-none transition-colors"
-                    placeholder="info@asquarestudios.com"
+                    placeholder="you@example.com"
                   />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <label className="text-secondary/40 text-[10px] uppercase tracking-widest font-bold">
+                  <label
+                    htmlFor="contact-phone"
+                    className="text-secondary/70 text-[10px] uppercase tracking-widest font-bold"
+                  >
                     Phone Number
                   </label>
                   <input
+                    id="contact-phone"
                     type="tel"
                     name="phone"
                     value={formData.phone}
@@ -440,10 +452,14 @@ const Contact = () => {
                   />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <label className="text-secondary/40 text-[10px] uppercase tracking-widest font-bold">
+                  <label
+                    htmlFor="contact-project-type"
+                    className="text-secondary/70 text-[10px] uppercase tracking-widest font-bold"
+                  >
                     Project Type
                   </label>
                   <select
+                    id="contact-project-type"
                     name="projectType"
                     value={formData.projectType}
                     onChange={handleChange}
@@ -460,10 +476,14 @@ const Contact = () => {
                   </select>
                 </div>
                 <div className="flex flex-col gap-2 md:col-span-2">
-                  <label className="text-secondary/40 text-[10px] uppercase tracking-widest font-bold">
+                  <label
+                    htmlFor="contact-location"
+                    className="text-secondary/70 text-[10px] uppercase tracking-widest font-bold"
+                  >
                     Project Location
                   </label>
                   <input
+                    id="contact-location"
                     type="text"
                     name="location"
                     value={formData.location}
@@ -473,10 +493,14 @@ const Contact = () => {
                   />
                 </div>
                 <div className="flex flex-col gap-2 md:col-span-2">
-                  <label className="text-secondary/40 text-[10px] uppercase tracking-widest font-bold">
+                  <label
+                    htmlFor="contact-message"
+                    className="text-secondary/70 text-[10px] uppercase tracking-widest font-bold"
+                  >
                     Your Message
                   </label>
                   <textarea
+                    id="contact-message"
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
@@ -565,7 +589,7 @@ const Contact = () => {
               key={index}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: "some" }}
               transition={{ duration: 0.8, delay: index * 0.1 }}
               className="bg-secondary/5 border border-secondary/10 p-8 hover:border-gold/30 transition-all duration-300"
             >

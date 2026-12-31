@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { twMerge } from "tailwind-merge";
-import logo from "../assets/logo.webp";
+import logo from "../assets/logo No Background.png";
 import { useTheme } from "../context/ThemeContext";
 
 function cn(...inputs: ClassValue[]) {
@@ -68,7 +68,8 @@ const Navbar = () => {
               className="imgLogo"
               src={logo}
               alt="A Square Studio Logo"
-              loading="lazy"
+              loading="eager"
+              decoding="sync"
             />
           </div>
         </Link>
@@ -103,14 +104,12 @@ const Navbar = () => {
           >
             {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
           </button>
-          <a
-            href="https://forms.gle/fu33Hxnn6kmrZrNQ9"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/contact"
             className="bg-gold text-primary px-6 py-2 text-xs uppercase tracking-widest font-bold hover:bg-secondary transition-colors duration-300"
           >
             Get a Quote
-          </a>{" "}
+          </Link>
         </div>
 
         {/* Mobile Toggle */}
@@ -125,7 +124,7 @@ const Navbar = () => {
           <button
             type="button"
             ref={toggleButtonRef}
-            className="text-secondary"
+            className="w-11 h-11 flex items-center justify-center text-secondary"
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? "Close menu" : "Open menu"}
             aria-expanded={isOpen}

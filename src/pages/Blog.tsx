@@ -31,13 +31,19 @@ const Blog = () => {
 
       {/* Blog Grid */}
       <section className="px-6 md:px-12 max-w-7xl mx-auto pb-32">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+        <div
+          className={`grid gap-12 ${
+            BLOG_POSTS.length === 1
+              ? "grid-cols-1 max-w-xl"
+              : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+          }`}
+        >
           {BLOG_POSTS.map((post, index) => (
             <motion.div
               key={post.id}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: "some" }}
               transition={{ duration: 0.8, delay: index * 0.1 }}
               className="group"
             >
@@ -52,7 +58,7 @@ const Blog = () => {
                 <div className="absolute inset-0 border border-secondary/10 group-hover:border-gold/30 transition-colors duration-500 pointer-events-none" />
               </div>
 
-              <div className="flex items-center gap-6 text-secondary/40 text-[10px] uppercase tracking-widest mb-4">
+              <div className="flex items-center gap-6 text-secondary/70 text-[10px] uppercase tracking-widest mb-4">
                 <div className="flex items-center gap-2">
                   <Calendar size={12} className="text-gold" />
                   <span>{post.date}</span>
@@ -77,7 +83,7 @@ const Blog = () => {
               <Link
                 to={`/blog/${post.slug}`}
                 aria-label={`Read article: ${post.title}`}
-                className="flex items-center gap-2 text-secondary/40 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
+                className="flex items-center gap-2 text-secondary/70 text-[10px] uppercase tracking-widest font-bold group-hover:text-gold transition-colors duration-300"
               >
                 Read article <ArrowRight size={12} />
               </Link>

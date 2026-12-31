@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import logo from "../assets/logo.webp";
+import logo from "../assets/logo No Background.png";
 import { ADDRESS } from "../constants";
 
 const Footer = () => {
@@ -20,7 +20,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-primary text-secondary pt-20 pb-10 px-6 md:px-12 border-t border-secondary/10">
+    <footer className="bg-primary text-secondary pt-20 pb-28 md:pb-10 px-6 md:px-12 border-t border-secondary/10">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
         {/* Brand Section */}
         <div className="flex flex-col gap-6">
@@ -191,20 +191,20 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto pt-10 border-t border-secondary/10 flex flex-col md:flex-row justify-between items-center gap-6">
-        <p className="text-secondary/60 text-[10px] uppercase tracking-widest">
+      <div className="max-w-7xl mx-auto pt-10 border-t border-secondary/10 flex flex-col md:flex-row justify-between items-center gap-6 md:pr-24">
+        <p className="text-secondary/70 text-[10px] uppercase tracking-widest">
           © {new Date().getFullYear()} A Square Studio. All rights reserved.
         </p>
         <div className="flex gap-8">
           <Link
             to="/privacy-policy"
-            className="text-secondary/60 text-[10px] uppercase tracking-widest hover:text-gold"
+            className="text-secondary/70 text-[10px] uppercase tracking-widest hover:text-gold"
           >
             Privacy Policy
           </Link>
           <Link
             to="/terms-of-service"
-            className="text-secondary/60 text-[10px] uppercase tracking-widest hover:text-gold"
+            className="text-secondary/70 text-[10px] uppercase tracking-widest hover:text-gold"
           >
             Terms of Service
           </Link>
