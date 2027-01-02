@@ -345,6 +345,41 @@ export const TESTIMONIALS: Testimonial[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "3",
+    slug: "interior-design-trends-2027-india",
+    title: "Interior Design Trends 2027 in India: Warm Minimalism, Biophilic Homes and Smart Luxury",
+    description:
+      "Interior design trends 2027 in India for luxury homes, villas, offices and clinics in Delhi NCR, Gwalior and Indore: warm minimalism, biophilic design, climate-responsive architecture, sustainable materials and quiet smart-home integration by A Square Studio.",
+    excerpt:
+      "Cold white minimalism is out. In 2027 Indian luxury homes, villas and offices are warmer, greener, climate-smart and quietly intelligent — here is what to actually use.",
+    author: "Amit Singh",
+    date: "January 2, 2027",
+    datePublished: "2027-01-02",
+    image: akash_apartment_residential_design_gurugram,
+    body: [
+      { type: "p", text: "Interior design trends 2027 in India are not about copying a mood board. For luxury home design, villa architecture, office interiors and clinic design in Delhi NCR, Gwalior and Indore, the direction is clear: warmer minimalism, biophilic design, climate-responsive planning, durable sustainable materials and smart technology that stays invisible. At A Square Studio, an architecture studio and interior designer for turnkey villas, offices and commercial spaces, we read these trends through one filter — will it still feel right, work well and age gracefully after five years in Indian light, dust, heat and family life?" },
+      { type: "h2", text: "1. Warm minimalism replaces cold white rooms" },
+      { type: "p", text: "The biggest shift in modern home interior design is from stark white and grey to warm beige, clay, terracotta, sage, olive, walnut and muted ink blue. Rooms stay uncluttered, but natural texture does the work: limewash and mineral-textured walls, honed stone, cane, linen, jute and wood with visible grain. For a luxury living room or bedroom, choose one calm base colour, one deeper accent and repeat the same wood tone across furniture and panelling. That restraint is what makes a home look premium in photographs and peaceful in daily use." },
+      { type: "h2", text: "2. Biophilic design: nature planned, not placed" },
+      { type: "p", text: "Biophilic architecture in 2027 means daylight, ventilation, courtyard views, indoor planters, balcony gardens and green walls are drawn into the floor plan, not added after handover. In a villa or independent house, a double-height window, a shaded terrace, a small internal court or a planter ledge beside the staircase can change how the whole home breathes. In offices and clinics, plants near waiting and breakout areas soften first impressions and support a calmer patient and client experience. The practical rule: every green element needs light, water access and a maintenance plan, otherwise it becomes a burden within months." },
+      { type: "h2", text: "3. Climate-responsive architecture for Indian summers" },
+      { type: "p", text: "Passive cooling is returning as serious design, not nostalgia. Deep balconies, jaali screens, pergolas, cross-ventilation, shaded west-facing windows, reflective roof finishes and the right window-to-wall ratio reduce heat before air-conditioning has to fight it. This matters in Delhi NCR, Gwalior and Indore, where summer comfort decides whether a beautiful elevation is actually livable. A good architect plans orientation, openings and shading at concept stage; adding films and heavy curtains later is only a repair." },
+      { type: "h2", text: "4. Sustainable materials that last longer" },
+      { type: "p", text: "Sustainable interior design in 2027 is less about labels and more about lifespan. Solid and responsibly sourced wood, good-grade plywood, low-VOC paints, natural stone used where it performs, recycled terrazzo or glass where suitable, and hardware that can be serviced all reduce replacement waste. The most sustainable kitchen, wardrobe or office workstation is the one you do not rip out in three years. Specify materials by use: wet areas, high-touch surfaces and flooring need performance first, appearance second." },
+      { type: "h2", text: "5. Smart homes, quietly integrated" },
+      { type: "p", text: "Smart luxury home design now hides the technology. Lighting scenes that follow the time of day, motorised curtains, smart locks, video doorbells, concealed speakers, flush switches and hidden cable management should be planned with electrical drawings, not surface-mounted after painting. In turnkey projects, decide early which rooms truly need automation — living, primary bedroom, home theatre, office meeting rooms — and keep manual control simple for family, guests and staff. Intelligence should reduce effort, not create a new learning curve in every room." },
+      { type: "h2", text: "6. Multifunctional rooms and hidden storage" },
+      { type: "p", text: "Homes and offices are asking every room to do more: a study that becomes a guest room, a clinic consultation room that supports tele-consults, an office cabin that works for focused calls and small meetings. Built-in storage walls, foldable or sliding partitions, window seats with storage and furniture scaled to the room make compact spaces feel larger without looking crowded. This is where interior design earns its fee — in centimetres, clearances and daily movement, not only in finishes." },
+      { type: "h2", text: "7. Indian craft, used with restraint" },
+      { type: "p", text: "Contemporary Indian interiors are bringing back cane weaving, stone inlay, carved wood, brass details, block-printed textiles and local artisan work — but as focal pieces, not theme decoration. One crafted screen, one stone console or one textile layer can give a modern villa or office an identity that imported catalogue furniture cannot. Pair craft with calm backgrounds so the piece is noticed, and confirm finish samples under your actual lighting before bulk execution." },
+      { type: "h2", text: "How to use 2027 trends without wasting budget" },
+      { type: "p", text: "Start with layout, daylight and ventilation, because those cannot be changed cheaply later. Then fix the material palette, lighting layers and storage. Add trend colours and decor last, where they can be refreshed. Avoid extreme curves everywhere, single-colour rooms that date quickly, and gadget-led design with no service support. A design-first turnkey approach — concept, 3D visualisation, drawings, BOQ and then execution under one accountable team — helps you see the space, approve finishes and control cost before site work begins." },
+      { type: "h2", text: "Planning a home, villa, office or clinic in 2027?" },
+      { type: "p", text: "If you are planning architecture, interior design or a turnkey project in Delhi NCR, Gwalior or Indore, message TRY on Instagram @aasquarestudios or write to info@asquarestudios.com for a free first consultation call. Slots are limited and enquiries are qualified before scheduling, so please share your project type, city and area, approximate size and budget range, and when you want to start. Please note the consultation call is free; site visits are scheduled after qualification." },
+      { type: "p", text: "Images on this page are illustrative design visuals. Trend suitability, materials and costs depend on site conditions, climate, specifications and approvals, and are confirmed in drawings and a written BOQ before execution." },
+    ],
+  },
+  {
     id: "2",
     slug: "office-interior-cost-delhi-ncr",
     title: "Office Interior Cost in Delhi NCR: What Actually Decides It",
