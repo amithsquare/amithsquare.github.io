@@ -101,6 +101,26 @@ const BlogPost = () => {
             </p>
           );
         })}
+        <nav aria-label="Related articles" className="mt-16 pt-10 border-t border-secondary/10">
+          <h2 className="text-secondary text-2xl font-serif mb-6">Related articles</h2>
+          <ul className="space-y-4">
+            {BLOG_POSTS.filter((p) => p.slug !== post.slug).map((p) => (
+              <li key={p.slug}>
+                <Link to={`/blog/${p.slug}/`} className="text-gold hover:underline text-lg">
+                  {p.title}
+                </Link>
+                <p className="text-secondary/60">{p.excerpt}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="text-secondary/70 text-lg mt-8">
+            Explore our{" "}
+            <Link to="/services" className="text-gold hover:underline">architecture, interior design and turnkey services</Link>
+            {" "}or{" "}
+            <Link to="/contact" className="text-gold hover:underline">contact A Square Studio</Link>
+            {" "}for a free first consultation call. Limited slots; enquiries are qualified before scheduling.
+          </p>
+        </nav>
       </article>
     </div>
   );
