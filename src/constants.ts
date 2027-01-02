@@ -345,6 +345,39 @@ export const TESTIMONIALS: Testimonial[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "2",
+    slug: "office-interior-cost-delhi-ncr",
+    title: "Office Interior Cost in Delhi NCR: What Actually Decides It",
+    description:
+      "Planning an office interior in Delhi NCR, Gwalior or Indore? The factors that decide cost per square foot, how to read a BOQ, and how A Square Studio approaches turnkey office design in 2027.",
+    excerpt:
+      "Two offices of the same size can cost very differently. Here is what actually decides office interior cost — and how to budget without surprises.",
+    author: "Amit Singh",
+    date: "January 2, 2027",
+    datePublished: "2027-01-02",
+    image: it_company_office_interior_design_noida,
+    body: [
+      { type: "p", text: "If you are planning an office in Delhi NCR, Gwalior or Indore in 2027, the first question is usually the same: what will it cost per square foot? The honest answer is that area alone does not decide the budget. Two offices of identical size can land at very different totals depending on what goes inside them. This guide explains the factors that actually move the number, so you can brief a designer clearly and compare quotations fairly." },
+      { type: "h2", text: "1. Layout and partitions" },
+      { type: "p", text: "An open workstation floor is usually simpler to build than a floor divided into cabins, meeting rooms, a reception, focus rooms and storage. Every partition adds material, doors, hardware, electrical points and finishing. Glass partitions, acoustic treatment and soundproof cabins cost more than basic gypsum divisions, but they also change how private and quiet the office feels. Decide early how many enclosed rooms you truly need — layout is the first cost lever." },
+      { type: "h2", text: "2. Ceiling, lighting and electrical" },
+      { type: "p", text: "A plain grid ceiling with panel lights sits at one end of the range; layered ceilings, cove lighting, designer fixtures and scene controls sit at the other. Electrical load matters too: workstations, server or UPS rooms, pantry equipment and air-conditioning changes all add cabling, distribution boards and safety work. Lighting is where clients feel quality every day, so it is worth planning properly rather than treating it as a leftover line item." },
+      { type: "h2", text: "3. Furniture and workstations" },
+      { type: "p", text: "Modular workstations, ergonomic chairs, storage units, conference tables and reception desks can form a large share of the budget. Ready-made furniture, custom carpentry and premium finishes each carry different costs and lead times. A clear furniture list — how many seats, what storage, which rooms — prevents the common surprise where the civil work is priced but the furniture is not." },
+      { type: "h2", text: "4. Flooring, wall finishes and branding" },
+      { type: "p", text: "Carpet tiles, vinyl, laminate, stone and wooden flooring differ in price, maintenance and acoustic behaviour. Wall panelling, fluted panels, paint textures, wallpaper and brand graphics similarly change both cost and first impression. Your reception and meeting rooms are where clients judge your company in the first ten seconds, so many businesses invest there and keep back-office areas simpler." },
+      { type: "h2", text: "5. Services: AC, networking, fire and access" },
+      { type: "p", text: "Air-conditioning modifications, data cabling, Wi-Fi planning, CCTV, access control and fire-safety requirements are easy to underestimate because they are partly invisible. Building rules and landlord approvals in commercial complexes can also add conditions. These services should be scoped in writing before work starts, not discovered midway." },
+      { type: "h2", text: "How to read an office interior quotation" },
+      { type: "p", text: "Ask for a BOQ — a bill of quantities — that lists each item, its specification, quantity, rate and amount. Check what is excluded: furniture, AC work, networking, taxes, landlord charges and loose items are common exclusions. Compare quotations item by item, not just by the final total or a single per-square-foot figure. A lower total that excludes half the scope is not actually cheaper." },
+      { type: "h2", text: "Design first, then price: the A Square Studio approach" },
+      { type: "p", text: "At A Square Studio, office projects begin with understanding how your team works: headcount, meeting patterns, client visits and growth plans. We then develop the layout, 3D visualisation and drawings before execution, so you can see the space and approve finishes before money is spent on site. With architecture, interiors and turnkey delivery under one accountable team, design decisions and site execution stay aligned across Delhi NCR, Gwalior and Indore." },
+      { type: "h2", text: "Start with a free first consultation call" },
+      { type: "p", text: "Planning an office, clinic, villa or commercial space in 2027? Message TRY on Instagram @aasquarestudios or write to info@asquarestudios.com for a free first consultation call. Slots are limited and enquiries are qualified before scheduling, so please share your project type, city and area, approximate size and budget range, and when you want to start. Please note the consultation call is free; site visits are scheduled after qualification." },
+      { type: "p", text: "Images on this page are illustrative design visuals. Final costs depend on site conditions, specifications and approvals, and are confirmed in a written BOQ before execution." },
+    ],
+  },
+  {
     id: "1",
     slug: "turnkey-farmhouse-contract-checklist",
     title: "Turnkey Farmhouse Contract Checklist",
